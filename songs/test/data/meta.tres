@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="RubiconLevelMetadata" format=3 uid="uid://dwekmput7mpyr"]
+
+[ext_resource type="Script" uid="uid://bn0j3jpwu1e0p" path="res://addons/rubicon/scripts/data/rubicon_level_metadata.gd" id="1_tu7hh"]
+[ext_resource type="Script" uid="uid://c1dyvxe4okjkv" path="res://addons/rubicon/scripts/data/rubicon_time_change.gd" id="2_c38qr"]
+
+[sub_resource type="Resource" id="Resource_tu7hh"]
+script = ExtResource("2_c38qr")
+bpm = 150.0
+
+[resource]
+script = ExtResource("1_tu7hh")
+title = "test"
+time_changes = Array[ExtResource("2_c38qr")]([SubResource("Resource_tu7hh")])

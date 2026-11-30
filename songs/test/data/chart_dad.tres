@@ -1,0 +1,3029 @@
+[gd_resource type="Resource" script_class="RubiChart" format=3 uid="uid://ljq7s1asx6x5"]
+
+[ext_resource type="Script" uid="uid://iwh2edatglg5" path="res://addons/rubicon/scripts/data/chart/rubichart.gd" id="1_g3r0h"]
+[ext_resource type="Script" uid="uid://cqv0q12des2ei" path="res://addons/rubicon/scripts/data/chart/rubichart_scroll_velocity.gd" id="2_efxyq"]
+[ext_resource type="Script" uid="uid://vft2yke1y47m" path="res://addons/rubicon/scripts/data/chart/rubichart_section.gd" id="3_ieuhw"]
+[ext_resource type="Script" uid="uid://bqufootljq8sg" path="res://addons/rubicon/scripts/data/chart/rubichart_row.gd" id="4_80fge"]
+[ext_resource type="Script" uid="uid://bklt30g5xeqe7" path="res://addons/rubicon/scripts/data/chart/rubichart_note.gd" id="5_w46vx"]
+
+[sub_resource type="Resource" id="Resource_mm0mt"]
+script = ExtResource("2_efxyq")
+
+[sub_resource type="Resource" id="Resource_8vvi1"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_6eocq"]
+script = ExtResource("4_80fge")
+quant = 1
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_8vvi1")])
+
+[sub_resource type="Resource" id="Resource_7cj8h"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_2uyco"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_7cj8h")])
+
+[sub_resource type="Resource" id="Resource_lha41"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_5dmp3"]
+script = ExtResource("4_80fge")
+offset = 2
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_lha41")])
+
+[sub_resource type="Resource" id="Resource_qhp2s"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_8b3md"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_qhp2s")])
+
+[sub_resource type="Resource" id="Resource_qatxb"]
+script = ExtResource("3_ieuhw")
+measure = 8
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_6eocq"), SubResource("Resource_2uyco"), SubResource("Resource_5dmp3"), SubResource("Resource_8b3md")])
+
+[sub_resource type="Resource" id="Resource_161in"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_pqs8j"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 1
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_161in")])
+
+[sub_resource type="Resource" id="Resource_5m22e"]
+script = ExtResource("3_ieuhw")
+measure = 9
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_pqs8j")])
+
+[sub_resource type="Resource" id="Resource_ex0yi"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_u37v2"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_ex0yi")])
+
+[sub_resource type="Resource" id="Resource_5ha7r"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_mx5v7"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_5ha7r")])
+
+[sub_resource type="Resource" id="Resource_qxg6n"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_0hifv"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_qxg6n")])
+
+[sub_resource type="Resource" id="Resource_sdpr0"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_h5h85"]
+script = ExtResource("4_80fge")
+offset = 2
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_sdpr0")])
+
+[sub_resource type="Resource" id="Resource_6e8qk"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_7cyw6"]
+script = ExtResource("4_80fge")
+offset = 5
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_6e8qk")])
+
+[sub_resource type="Resource" id="Resource_64dod"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_h16eb"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_64dod")])
+
+[sub_resource type="Resource" id="Resource_h8jh3"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_hxke4"]
+script = ExtResource("4_80fge")
+offset = 7
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_h8jh3")])
+
+[sub_resource type="Resource" id="Resource_w0ixw"]
+script = ExtResource("3_ieuhw")
+measure = 10
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_u37v2"), SubResource("Resource_mx5v7"), SubResource("Resource_0hifv"), SubResource("Resource_h5h85"), SubResource("Resource_7cyw6"), SubResource("Resource_h16eb"), SubResource("Resource_hxke4")])
+
+[sub_resource type="Resource" id="Resource_1k4qr"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_rk137"]
+script = ExtResource("4_80fge")
+quant = 1
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_1k4qr")])
+
+[sub_resource type="Resource" id="Resource_iw555"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 16
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_1k4qr")])
+
+[sub_resource type="Resource" id="Resource_qq0lt"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_hmb63"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_qq0lt")])
+
+[sub_resource type="Resource" id="Resource_wernd"]
+script = ExtResource("4_80fge")
+offset = 7
+quant = 16
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_qq0lt")])
+
+[sub_resource type="Resource" id="Resource_hxbc6"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_wa3um"]
+script = ExtResource("4_80fge")
+offset = 2
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_hxbc6")])
+
+[sub_resource type="Resource" id="Resource_r71mm"]
+script = ExtResource("4_80fge")
+offset = 11
+quant = 16
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_hxbc6")])
+
+[sub_resource type="Resource" id="Resource_dsvs7"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_3lq30"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_dsvs7")])
+
+[sub_resource type="Resource" id="Resource_vq2c2"]
+script = ExtResource("4_80fge")
+offset = 15
+quant = 16
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_dsvs7")])
+
+[sub_resource type="Resource" id="Resource_kghbx"]
+script = ExtResource("3_ieuhw")
+measure = 12
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_rk137"), SubResource("Resource_iw555"), SubResource("Resource_hmb63"), SubResource("Resource_wernd"), SubResource("Resource_wa3um"), SubResource("Resource_r71mm"), SubResource("Resource_3lq30"), SubResource("Resource_vq2c2")])
+
+[sub_resource type="Resource" id="Resource_ulu1s"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_a4t62"]
+script = ExtResource("4_80fge")
+quant = 1
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_ulu1s")])
+
+[sub_resource type="Resource" id="Resource_bvmla"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_ci0dd"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_bvmla")])
+
+[sub_resource type="Resource" id="Resource_xawh3"]
+script = ExtResource("4_80fge")
+offset = 7
+quant = 16
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_ulu1s"), SubResource("Resource_bvmla")])
+
+[sub_resource type="Resource" id="Resource_lw6dg"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_twl2p"]
+script = ExtResource("4_80fge")
+offset = 2
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_lw6dg")])
+
+[sub_resource type="Resource" id="Resource_odj60"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_joyt1"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_odj60")])
+
+[sub_resource type="Resource" id="Resource_blqy1"]
+script = ExtResource("4_80fge")
+offset = 15
+quant = 16
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_lw6dg"), SubResource("Resource_odj60")])
+
+[sub_resource type="Resource" id="Resource_a4c5a"]
+script = ExtResource("3_ieuhw")
+measure = 14
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_a4t62"), SubResource("Resource_ci0dd"), SubResource("Resource_xawh3"), SubResource("Resource_twl2p"), SubResource("Resource_joyt1"), SubResource("Resource_blqy1")])
+
+[sub_resource type="Resource" id="Resource_12d0l"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_8wn8r"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_56k0i"]
+script = ExtResource("4_80fge")
+quant = 1
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_12d0l"), SubResource("Resource_8wn8r")])
+
+[sub_resource type="Resource" id="Resource_kf85g"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_js2xg"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_oq4jr"]
+script = ExtResource("4_80fge")
+offset = 2
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_kf85g"), SubResource("Resource_js2xg")])
+
+[sub_resource type="Resource" id="Resource_kioyu"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_3xdst"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_1qybk"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 1
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_kioyu"), SubResource("Resource_3xdst")])
+
+[sub_resource type="Resource" id="Resource_184jf"]
+script = ExtResource("3_ieuhw")
+measure = 16
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_56k0i"), SubResource("Resource_oq4jr"), SubResource("Resource_1qybk")])
+
+[sub_resource type="Resource" id="Resource_gvg5t"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_syv0c"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_m3oqw"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_gvg5t"), SubResource("Resource_syv0c")])
+
+[sub_resource type="Resource" id="Resource_2qqod"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_g0uxd"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_q0kba"]
+script = ExtResource("4_80fge")
+offset = 2
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_2qqod"), SubResource("Resource_g0uxd")])
+
+[sub_resource type="Resource" id="Resource_c1vev"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_8t7bf"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_lqh3v"]
+script = ExtResource("4_80fge")
+offset = 5
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_c1vev"), SubResource("Resource_8t7bf")])
+
+[sub_resource type="Resource" id="Resource_ruk8a"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_r1s0n"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_djdi3"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_ruk8a"), SubResource("Resource_r1s0n")])
+
+[sub_resource type="Resource" id="Resource_ruwv2"]
+script = ExtResource("3_ieuhw")
+measure = 17
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_m3oqw"), SubResource("Resource_q0kba"), SubResource("Resource_lqh3v"), SubResource("Resource_djdi3")])
+
+[sub_resource type="Resource" id="Resource_oeekd"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_413xo"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 1
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_oeekd")])
+
+[sub_resource type="Resource" id="Resource_3r7xn"]
+script = ExtResource("3_ieuhw")
+measure = 19
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_413xo")])
+
+[sub_resource type="Resource" id="Resource_23o38"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_4piav"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_23o38")])
+
+[sub_resource type="Resource" id="Resource_7sqi6"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_xajwj"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_7sqi6")])
+
+[sub_resource type="Resource" id="Resource_3qyli"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 16
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_7sqi6")])
+
+[sub_resource type="Resource" id="Resource_iqpo5"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_uu2u3"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_iqpo5")])
+
+[sub_resource type="Resource" id="Resource_jawm2"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_0n14p"]
+script = ExtResource("4_80fge")
+offset = 5
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_jawm2")])
+
+[sub_resource type="Resource" id="Resource_d35kk"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_bsdnf"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_d35kk")])
+
+[sub_resource type="Resource" id="Resource_4hi5m"]
+script = ExtResource("4_80fge")
+offset = 7
+quant = 16
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_d35kk")])
+
+[sub_resource type="Resource" id="Resource_r4shp"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_ltb8d"]
+script = ExtResource("4_80fge")
+offset = 2
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_r4shp")])
+
+[sub_resource type="Resource" id="Resource_rib8j"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_5id2t"]
+script = ExtResource("4_80fge")
+offset = 9
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_rib8j")])
+
+[sub_resource type="Resource" id="Resource_cpnjb"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_whpjc"]
+script = ExtResource("4_80fge")
+offset = 5
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_cpnjb")])
+
+[sub_resource type="Resource" id="Resource_qu2tu"]
+script = ExtResource("4_80fge")
+offset = 11
+quant = 16
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_cpnjb")])
+
+[sub_resource type="Resource" id="Resource_t84lf"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_xteoi"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_t84lf")])
+
+[sub_resource type="Resource" id="Resource_1qm4e"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_xqqv1"]
+script = ExtResource("4_80fge")
+offset = 13
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_1qm4e")])
+
+[sub_resource type="Resource" id="Resource_rajk0"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_doifk"]
+script = ExtResource("4_80fge")
+offset = 7
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_rajk0")])
+
+[sub_resource type="Resource" id="Resource_qfwlp"]
+script = ExtResource("4_80fge")
+offset = 15
+quant = 16
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_rajk0")])
+
+[sub_resource type="Resource" id="Resource_sm8u2"]
+script = ExtResource("3_ieuhw")
+measure = 20
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_4piav"), SubResource("Resource_xajwj"), SubResource("Resource_3qyli"), SubResource("Resource_uu2u3"), SubResource("Resource_0n14p"), SubResource("Resource_bsdnf"), SubResource("Resource_4hi5m"), SubResource("Resource_ltb8d"), SubResource("Resource_5id2t"), SubResource("Resource_whpjc"), SubResource("Resource_qu2tu"), SubResource("Resource_xteoi"), SubResource("Resource_xqqv1"), SubResource("Resource_doifk"), SubResource("Resource_qfwlp")])
+
+[sub_resource type="Resource" id="Resource_r1l1n"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_62vx3"]
+script = ExtResource("4_80fge")
+quant = 1
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_r1l1n")])
+
+[sub_resource type="Resource" id="Resource_dgax7"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_gpt38"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_dgax7")])
+
+[sub_resource type="Resource" id="Resource_6glh3"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_ervqf"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_6glh3")])
+
+[sub_resource type="Resource" id="Resource_rmhrt"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 16
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_6glh3")])
+
+[sub_resource type="Resource" id="Resource_uwief"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_k16mw"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_uwief")])
+
+[sub_resource type="Resource" id="Resource_e38qe"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_bnr5r"]
+script = ExtResource("4_80fge")
+offset = 5
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_e38qe")])
+
+[sub_resource type="Resource" id="Resource_m46y2"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_v1505"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_m46y2")])
+
+[sub_resource type="Resource" id="Resource_cfy6w"]
+script = ExtResource("4_80fge")
+offset = 7
+quant = 16
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_m46y2")])
+
+[sub_resource type="Resource" id="Resource_e6nbb"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_ioltu"]
+script = ExtResource("4_80fge")
+offset = 2
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_e6nbb")])
+
+[sub_resource type="Resource" id="Resource_07oce"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_wv7xs"]
+script = ExtResource("4_80fge")
+offset = 9
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_07oce")])
+
+[sub_resource type="Resource" id="Resource_04dii"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_1rpru"]
+script = ExtResource("4_80fge")
+offset = 5
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_04dii")])
+
+[sub_resource type="Resource" id="Resource_l6yfl"]
+script = ExtResource("4_80fge")
+offset = 11
+quant = 16
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_04dii")])
+
+[sub_resource type="Resource" id="Resource_wunly"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_chrp3"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_wunly")])
+
+[sub_resource type="Resource" id="Resource_5qcyv"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_gdg2n"]
+script = ExtResource("4_80fge")
+offset = 13
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_5qcyv")])
+
+[sub_resource type="Resource" id="Resource_o8ioy"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_88u4s"]
+script = ExtResource("4_80fge")
+offset = 7
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_o8ioy")])
+
+[sub_resource type="Resource" id="Resource_i3nl5"]
+script = ExtResource("4_80fge")
+offset = 15
+quant = 16
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_o8ioy")])
+
+[sub_resource type="Resource" id="Resource_d8wcp"]
+script = ExtResource("3_ieuhw")
+measure = 21
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_62vx3"), SubResource("Resource_gpt38"), SubResource("Resource_ervqf"), SubResource("Resource_rmhrt"), SubResource("Resource_k16mw"), SubResource("Resource_bnr5r"), SubResource("Resource_v1505"), SubResource("Resource_cfy6w"), SubResource("Resource_ioltu"), SubResource("Resource_wv7xs"), SubResource("Resource_1rpru"), SubResource("Resource_l6yfl"), SubResource("Resource_chrp3"), SubResource("Resource_gdg2n"), SubResource("Resource_88u4s"), SubResource("Resource_i3nl5")])
+
+[sub_resource type="Resource" id="Resource_lm1mb"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_x71k8"]
+script = ExtResource("4_80fge")
+quant = 1
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_lm1mb")])
+
+[sub_resource type="Resource" id="Resource_2gggi"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_cwudq"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_2gggi")])
+
+[sub_resource type="Resource" id="Resource_5gadp"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_2n12c"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_5gadp")])
+
+[sub_resource type="Resource" id="Resource_6bd2d"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_dp3fo"]
+script = ExtResource("4_80fge")
+offset = 5
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_6bd2d")])
+
+[sub_resource type="Resource" id="Resource_4kduv"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_h4j6b"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_4kduv")])
+
+[sub_resource type="Resource" id="Resource_hhwm3"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_tfyp0"]
+script = ExtResource("4_80fge")
+offset = 7
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_hhwm3")])
+
+[sub_resource type="Resource" id="Resource_ms52c"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_0u0cc"]
+script = ExtResource("4_80fge")
+offset = 2
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_ms52c")])
+
+[sub_resource type="Resource" id="Resource_ngk3o"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_ghiwh"]
+script = ExtResource("4_80fge")
+offset = 5
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_ngk3o")])
+
+[sub_resource type="Resource" id="Resource_u47xr"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_onp8d"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_u47xr")])
+
+[sub_resource type="Resource" id="Resource_mpx1s"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_5dr61"]
+script = ExtResource("4_80fge")
+offset = 13
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_mpx1s")])
+
+[sub_resource type="Resource" id="Resource_ilcdw"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_72ojj"]
+script = ExtResource("4_80fge")
+offset = 7
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_ilcdw")])
+
+[sub_resource type="Resource" id="Resource_1ad8u"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_as70q"]
+script = ExtResource("4_80fge")
+offset = 15
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_1ad8u")])
+
+[sub_resource type="Resource" id="Resource_82ugp"]
+script = ExtResource("3_ieuhw")
+measure = 24
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_x71k8"), SubResource("Resource_cwudq"), SubResource("Resource_2n12c"), SubResource("Resource_dp3fo"), SubResource("Resource_h4j6b"), SubResource("Resource_tfyp0"), SubResource("Resource_0u0cc"), SubResource("Resource_ghiwh"), SubResource("Resource_onp8d"), SubResource("Resource_5dr61"), SubResource("Resource_72ojj"), SubResource("Resource_as70q")])
+
+[sub_resource type="Resource" id="Resource_86t2d"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_dxsya"]
+script = ExtResource("4_80fge")
+quant = 1
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_86t2d")])
+
+[sub_resource type="Resource" id="Resource_ae1dt"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_mkmgv"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_ae1dt")])
+
+[sub_resource type="Resource" id="Resource_pype0"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_3dpur"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_pype0")])
+
+[sub_resource type="Resource" id="Resource_1516x"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_6q3n2"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_1516x")])
+
+[sub_resource type="Resource" id="Resource_adeer"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_m8gw7"]
+script = ExtResource("4_80fge")
+offset = 2
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_adeer")])
+
+[sub_resource type="Resource" id="Resource_q8sgc"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_c830f"]
+script = ExtResource("4_80fge")
+offset = 5
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_q8sgc")])
+
+[sub_resource type="Resource" id="Resource_ugem4"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_tlgu8"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_ugem4")])
+
+[sub_resource type="Resource" id="Resource_fumpc"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_myrf1"]
+script = ExtResource("4_80fge")
+offset = 7
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_fumpc")])
+
+[sub_resource type="Resource" id="Resource_2i7g3"]
+script = ExtResource("3_ieuhw")
+measure = 25
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_dxsya"), SubResource("Resource_mkmgv"), SubResource("Resource_3dpur"), SubResource("Resource_6q3n2"), SubResource("Resource_m8gw7"), SubResource("Resource_c830f"), SubResource("Resource_tlgu8"), SubResource("Resource_myrf1")])
+
+[sub_resource type="Resource" id="Resource_ljxgh"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_wx00x"]
+script = ExtResource("4_80fge")
+quant = 1
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_ljxgh")])
+
+[sub_resource type="Resource" id="Resource_7rc5q"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_tavsx"]
+script = ExtResource("4_80fge")
+offset = 2
+quant = 12
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_7rc5q")])
+
+[sub_resource type="Resource" id="Resource_05uxa"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_qw4bk"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 3
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_05uxa")])
+
+[sub_resource type="Resource" id="Resource_xxaxp"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_ewukv"]
+script = ExtResource("4_80fge")
+offset = 2
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_xxaxp")])
+
+[sub_resource type="Resource" id="Resource_dy40q"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_u7573"]
+script = ExtResource("4_80fge")
+offset = 2
+quant = 3
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_dy40q")])
+
+[sub_resource type="Resource" id="Resource_30p1x"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_ot6t2"]
+script = ExtResource("4_80fge")
+offset = 10
+quant = 12
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_30p1x")])
+
+[sub_resource type="Resource" id="Resource_r31vv"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_bkgto"]
+script = ExtResource("4_80fge")
+offset = 11
+quant = 12
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_r31vv")])
+
+[sub_resource type="Resource" id="Resource_pohlf"]
+script = ExtResource("3_ieuhw")
+measure = 28
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_wx00x"), SubResource("Resource_tavsx"), SubResource("Resource_qw4bk"), SubResource("Resource_ewukv"), SubResource("Resource_u7573"), SubResource("Resource_ot6t2"), SubResource("Resource_bkgto")])
+
+[sub_resource type="Resource" id="Resource_wbf6e"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_a74p0"]
+script = ExtResource("4_80fge")
+quant = 1
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_wbf6e")])
+
+[sub_resource type="Resource" id="Resource_h540w"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 16
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_wbf6e")])
+
+[sub_resource type="Resource" id="Resource_w5g66"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_ikd7n"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_w5g66")])
+
+[sub_resource type="Resource" id="Resource_l4526"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 8
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_w5g66")])
+
+[sub_resource type="Resource" id="Resource_54xxx"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_ffvr0"]
+script = ExtResource("4_80fge")
+offset = 2
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_54xxx")])
+
+[sub_resource type="Resource" id="Resource_67816"]
+script = ExtResource("4_80fge")
+offset = 11
+quant = 16
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_54xxx")])
+
+[sub_resource type="Resource" id="Resource_iugaq"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_2q64q"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_iugaq")])
+
+[sub_resource type="Resource" id="Resource_js2do"]
+script = ExtResource("3_ieuhw")
+measure = 29
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_a74p0"), SubResource("Resource_h540w"), SubResource("Resource_ikd7n"), SubResource("Resource_l4526"), SubResource("Resource_ffvr0"), SubResource("Resource_67816"), SubResource("Resource_2q64q")])
+
+[sub_resource type="Resource" id="Resource_sccsi"]
+script = ExtResource("4_80fge")
+quant = 1
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_iugaq")])
+
+[sub_resource type="Resource" id="Resource_wlw6g"]
+script = ExtResource("3_ieuhw")
+measure = 30
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_sccsi")])
+
+[sub_resource type="Resource" id="Resource_l317j"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_wgpwf"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_2d56y"]
+script = ExtResource("4_80fge")
+quant = 1
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_l317j"), SubResource("Resource_wgpwf")])
+
+[sub_resource type="Resource" id="Resource_atsoj"]
+script = ExtResource("4_80fge")
+offset = 2
+quant = 4
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_l317j"), SubResource("Resource_wgpwf")])
+
+[sub_resource type="Resource" id="Resource_qoqhx"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_qpq2a"]
+script = ExtResource("4_80fge")
+offset = 7
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_qoqhx")])
+
+[sub_resource type="Resource" id="Resource_p6qv3"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_0ec3n"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_iy1c2"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 1
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_p6qv3"), SubResource("Resource_0ec3n")])
+
+[sub_resource type="Resource" id="Resource_sbckr"]
+script = ExtResource("3_ieuhw")
+measure = 32
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_2d56y"), SubResource("Resource_atsoj"), SubResource("Resource_qpq2a"), SubResource("Resource_iy1c2")])
+
+[sub_resource type="Resource" id="Resource_8sn7y"]
+script = ExtResource("4_80fge")
+offset = 2
+quant = 4
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_p6qv3"), SubResource("Resource_0ec3n")])
+
+[sub_resource type="Resource" id="Resource_602of"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_qvxa2"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_tymyu"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_602of"), SubResource("Resource_qvxa2")])
+
+[sub_resource type="Resource" id="Resource_rieqg"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_lmn1w"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_5o3df"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 1
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_rieqg"), SubResource("Resource_lmn1w")])
+
+[sub_resource type="Resource" id="Resource_wubfr"]
+script = ExtResource("3_ieuhw")
+measure = 33
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_8sn7y"), SubResource("Resource_tymyu"), SubResource("Resource_5o3df")])
+
+[sub_resource type="Resource" id="Resource_a52ts"]
+script = ExtResource("4_80fge")
+offset = 2
+quant = 4
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_rieqg"), SubResource("Resource_lmn1w")])
+
+[sub_resource type="Resource" id="Resource_4747c"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_6rvkp"]
+script = ExtResource("4_80fge")
+offset = 7
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_4747c")])
+
+[sub_resource type="Resource" id="Resource_6cd0r"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_tor68"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_actbg"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 1
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_6cd0r"), SubResource("Resource_tor68")])
+
+[sub_resource type="Resource" id="Resource_o4dii"]
+script = ExtResource("3_ieuhw")
+measure = 34
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_a52ts"), SubResource("Resource_6rvkp"), SubResource("Resource_actbg")])
+
+[sub_resource type="Resource" id="Resource_gpoe8"]
+script = ExtResource("4_80fge")
+offset = 2
+quant = 4
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_6cd0r"), SubResource("Resource_tor68")])
+
+[sub_resource type="Resource" id="Resource_erhk0"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_vs45m"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_84s20"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_erhk0"), SubResource("Resource_vs45m")])
+
+[sub_resource type="Resource" id="Resource_5pyot"]
+script = ExtResource("3_ieuhw")
+measure = 35
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_gpoe8"), SubResource("Resource_84s20")])
+
+[sub_resource type="Resource" id="Resource_dhjlt"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_hcnhl"]
+script = ExtResource("4_80fge")
+offset = 2
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_dhjlt")])
+
+[sub_resource type="Resource" id="Resource_8glu2"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_amstg"]
+script = ExtResource("4_80fge")
+offset = 5
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_8glu2")])
+
+[sub_resource type="Resource" id="Resource_58xdj"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_yj5n7"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_58xdj")])
+
+[sub_resource type="Resource" id="Resource_ml8ly"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_reccr"]
+script = ExtResource("4_80fge")
+offset = 7
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_ml8ly")])
+
+[sub_resource type="Resource" id="Resource_j76by"]
+script = ExtResource("4_80fge")
+offset = 15
+quant = 16
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_dhjlt"), SubResource("Resource_8glu2"), SubResource("Resource_58xdj")])
+
+[sub_resource type="Resource" id="Resource_uon38"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_rffbe"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_j7xbj"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_e6wuo"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_l48sq"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 1
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_uon38"), SubResource("Resource_rffbe"), SubResource("Resource_j7xbj"), SubResource("Resource_e6wuo")])
+
+[sub_resource type="Resource" id="Resource_aedbf"]
+script = ExtResource("3_ieuhw")
+measure = 37
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_hcnhl"), SubResource("Resource_amstg"), SubResource("Resource_yj5n7"), SubResource("Resource_reccr"), SubResource("Resource_j76by"), SubResource("Resource_l48sq")])
+
+[sub_resource type="Resource" id="Resource_5dsnv"]
+script = ExtResource("4_80fge")
+offset = 2
+quant = 4
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_uon38"), SubResource("Resource_rffbe"), SubResource("Resource_j7xbj"), SubResource("Resource_e6wuo")])
+
+[sub_resource type="Resource" id="Resource_uyjca"]
+script = ExtResource("3_ieuhw")
+measure = 38
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_5dsnv")])
+
+[sub_resource type="Resource" id="Resource_kdtob"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_hxqio"]
+script = ExtResource("4_80fge")
+offset = 2
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_kdtob")])
+
+[sub_resource type="Resource" id="Resource_7x13p"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_jn4q0"]
+script = ExtResource("4_80fge")
+offset = 9
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_7x13p")])
+
+[sub_resource type="Resource" id="Resource_8utb2"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_5i8bp"]
+script = ExtResource("4_80fge")
+offset = 5
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_8utb2")])
+
+[sub_resource type="Resource" id="Resource_1xfci"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_gfan7"]
+script = ExtResource("4_80fge")
+offset = 11
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_1xfci")])
+
+[sub_resource type="Resource" id="Resource_ewr7j"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_fkj3u"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_ewr7j")])
+
+[sub_resource type="Resource" id="Resource_a6flp"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_4gpu5"]
+script = ExtResource("4_80fge")
+offset = 25
+quant = 32
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_a6flp")])
+
+[sub_resource type="Resource" id="Resource_ux6gr"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_df5qy"]
+script = ExtResource("4_80fge")
+offset = 13
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_ux6gr")])
+
+[sub_resource type="Resource" id="Resource_bfka4"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_butfh"]
+script = ExtResource("4_80fge")
+offset = 27
+quant = 32
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_bfka4")])
+
+[sub_resource type="Resource" id="Resource_gyq0x"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_e6y3s"]
+script = ExtResource("4_80fge")
+offset = 7
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_gyq0x")])
+
+[sub_resource type="Resource" id="Resource_87osi"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_hrg51"]
+script = ExtResource("4_80fge")
+offset = 29
+quant = 32
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_87osi")])
+
+[sub_resource type="Resource" id="Resource_07oxe"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_kevlb"]
+script = ExtResource("4_80fge")
+offset = 15
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_07oxe")])
+
+[sub_resource type="Resource" id="Resource_mf5e4"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_3yk82"]
+script = ExtResource("4_80fge")
+offset = 31
+quant = 32
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_mf5e4")])
+
+[sub_resource type="Resource" id="Resource_nccqw"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_8fbo6"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 1
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_nccqw")])
+
+[sub_resource type="Resource" id="Resource_b4tb5"]
+script = ExtResource("3_ieuhw")
+measure = 39
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_hxqio"), SubResource("Resource_jn4q0"), SubResource("Resource_5i8bp"), SubResource("Resource_gfan7"), SubResource("Resource_fkj3u"), SubResource("Resource_4gpu5"), SubResource("Resource_df5qy"), SubResource("Resource_butfh"), SubResource("Resource_e6y3s"), SubResource("Resource_hrg51"), SubResource("Resource_kevlb"), SubResource("Resource_3yk82"), SubResource("Resource_8fbo6")])
+
+[sub_resource type="Resource" id="Resource_ybjfv"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_6kfj8"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_ybjfv")])
+
+[sub_resource type="Resource" id="Resource_cfvg4"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_3n300"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_cfvg4")])
+
+[sub_resource type="Resource" id="Resource_lcw4t"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_xwyy0"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_lcw4t")])
+
+[sub_resource type="Resource" id="Resource_y71sw"]
+script = ExtResource("4_80fge")
+offset = 11
+quant = 16
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_lcw4t")])
+
+[sub_resource type="Resource" id="Resource_fwo47"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_brmni"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_fwo47")])
+
+[sub_resource type="Resource" id="Resource_1pvm1"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_6dohw"]
+script = ExtResource("4_80fge")
+offset = 7
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_1pvm1")])
+
+[sub_resource type="Resource" id="Resource_38fio"]
+script = ExtResource("3_ieuhw")
+measure = 40
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_6kfj8"), SubResource("Resource_3n300"), SubResource("Resource_xwyy0"), SubResource("Resource_y71sw"), SubResource("Resource_brmni"), SubResource("Resource_6dohw")])
+
+[sub_resource type="Resource" id="Resource_f1bt5"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 8
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_1pvm1")])
+
+[sub_resource type="Resource" id="Resource_7yaog"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_70wqw"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_7yaog")])
+
+[sub_resource type="Resource" id="Resource_ibf02"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_t4t0r"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_ibf02")])
+
+[sub_resource type="Resource" id="Resource_bi25b"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_78kym"]
+script = ExtResource("4_80fge")
+offset = 2
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_bi25b")])
+
+[sub_resource type="Resource" id="Resource_uwc4n"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_pgub6"]
+script = ExtResource("4_80fge")
+offset = 2
+quant = 3
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_uwc4n")])
+
+[sub_resource type="Resource" id="Resource_5rh15"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_su372"]
+script = ExtResource("4_80fge")
+offset = 10
+quant = 12
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_5rh15")])
+
+[sub_resource type="Resource" id="Resource_8566n"]
+script = ExtResource("3_ieuhw")
+measure = 41
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_f1bt5"), SubResource("Resource_70wqw"), SubResource("Resource_t4t0r"), SubResource("Resource_78kym"), SubResource("Resource_pgub6"), SubResource("Resource_su372")])
+
+[sub_resource type="Resource" id="Resource_amhl4"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_jvrsa"]
+script = ExtResource("4_80fge")
+quant = 1
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_amhl4")])
+
+[sub_resource type="Resource" id="Resource_d57na"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_5fmrd"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_d57na")])
+
+[sub_resource type="Resource" id="Resource_m4tsv"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_tb6qd"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_m4tsv")])
+
+[sub_resource type="Resource" id="Resource_dpumb"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_xj2yh"]
+script = ExtResource("4_80fge")
+offset = 13
+quant = 32
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_dpumb")])
+
+[sub_resource type="Resource" id="Resource_b1d3h"]
+script = ExtResource("4_80fge")
+offset = 11
+quant = 16
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_dpumb")])
+
+[sub_resource type="Resource" id="Resource_0bvb3"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_0xiqr"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_0bvb3")])
+
+[sub_resource type="Resource" id="Resource_1kcse"]
+script = ExtResource("4_80fge")
+offset = 13
+quant = 16
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_0bvb3")])
+
+[sub_resource type="Resource" id="Resource_e1wjn"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_7no6y"]
+script = ExtResource("4_80fge")
+offset = 7
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_e1wjn")])
+
+[sub_resource type="Resource" id="Resource_vhenn"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_u8oos"]
+script = ExtResource("4_80fge")
+offset = 15
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_vhenn")])
+
+[sub_resource type="Resource" id="Resource_u61r5"]
+script = ExtResource("3_ieuhw")
+measure = 42
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_jvrsa"), SubResource("Resource_5fmrd"), SubResource("Resource_tb6qd"), SubResource("Resource_xj2yh"), SubResource("Resource_b1d3h"), SubResource("Resource_0xiqr"), SubResource("Resource_1kcse"), SubResource("Resource_7no6y"), SubResource("Resource_u8oos")])
+
+[sub_resource type="Resource" id="Resource_5ta8g"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_frk6s"]
+script = ExtResource("4_80fge")
+quant = 1
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_5ta8g")])
+
+[sub_resource type="Resource" id="Resource_g3xoa"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_y8jvs"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_g3xoa")])
+
+[sub_resource type="Resource" id="Resource_stt1c"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_310ly"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_stt1c")])
+
+[sub_resource type="Resource" id="Resource_mfdbu"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_iaa35"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_mfdbu")])
+
+[sub_resource type="Resource" id="Resource_lvmo5"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_6kqqo"]
+script = ExtResource("4_80fge")
+offset = 2
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_lvmo5")])
+
+[sub_resource type="Resource" id="Resource_8a8b4"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_aejhi"]
+script = ExtResource("4_80fge")
+offset = 5
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_8a8b4")])
+
+[sub_resource type="Resource" id="Resource_2ksg7"]
+script = ExtResource("4_80fge")
+offset = 13
+quant = 16
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_8a8b4")])
+
+[sub_resource type="Resource" id="Resource_uvffc"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_i4kmo"]
+script = ExtResource("4_80fge")
+offset = 7
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_uvffc")])
+
+[sub_resource type="Resource" id="Resource_aada8"]
+script = ExtResource("3_ieuhw")
+measure = 43
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_frk6s"), SubResource("Resource_y8jvs"), SubResource("Resource_310ly"), SubResource("Resource_iaa35"), SubResource("Resource_6kqqo"), SubResource("Resource_aejhi"), SubResource("Resource_2ksg7"), SubResource("Resource_i4kmo")])
+
+[sub_resource type="Resource" id="Resource_f5y4a"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_ida12"]
+script = ExtResource("4_80fge")
+quant = 1
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_f5y4a")])
+
+[sub_resource type="Resource" id="Resource_33jnr"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_lncrj"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_33jnr")])
+
+[sub_resource type="Resource" id="Resource_uoej1"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_0et0q"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_uoej1")])
+
+[sub_resource type="Resource" id="Resource_u77uu"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_37nay"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_u77uu")])
+
+[sub_resource type="Resource" id="Resource_4qnjb"]
+script = ExtResource("4_80fge")
+offset = 11
+quant = 16
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_u77uu")])
+
+[sub_resource type="Resource" id="Resource_4andu"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_veheu"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_4andu")])
+
+[sub_resource type="Resource" id="Resource_msxhc"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_cnrur"]
+script = ExtResource("4_80fge")
+offset = 7
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_msxhc")])
+
+[sub_resource type="Resource" id="Resource_w8xq7"]
+script = ExtResource("3_ieuhw")
+measure = 44
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_ida12"), SubResource("Resource_lncrj"), SubResource("Resource_0et0q"), SubResource("Resource_37nay"), SubResource("Resource_4qnjb"), SubResource("Resource_veheu"), SubResource("Resource_cnrur")])
+
+[sub_resource type="Resource" id="Resource_ijrgf"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 8
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_msxhc")])
+
+[sub_resource type="Resource" id="Resource_k666j"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_upx4a"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_k666j")])
+
+[sub_resource type="Resource" id="Resource_jd03p"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_0r2t3"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_jd03p")])
+
+[sub_resource type="Resource" id="Resource_tgwqc"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_6g4tc"]
+script = ExtResource("4_80fge")
+offset = 2
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_tgwqc")])
+
+[sub_resource type="Resource" id="Resource_6mm06"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_oyamk"]
+script = ExtResource("4_80fge")
+offset = 2
+quant = 3
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_6mm06")])
+
+[sub_resource type="Resource" id="Resource_448r4"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_kvdvn"]
+script = ExtResource("4_80fge")
+offset = 10
+quant = 12
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_448r4")])
+
+[sub_resource type="Resource" id="Resource_v8nlc"]
+script = ExtResource("3_ieuhw")
+measure = 45
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_ijrgf"), SubResource("Resource_upx4a"), SubResource("Resource_0r2t3"), SubResource("Resource_6g4tc"), SubResource("Resource_oyamk"), SubResource("Resource_kvdvn")])
+
+[sub_resource type="Resource" id="Resource_4v37n"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_bhh1f"]
+script = ExtResource("4_80fge")
+quant = 1
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_4v37n")])
+
+[sub_resource type="Resource" id="Resource_x3vj7"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_4rt78"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_x3vj7")])
+
+[sub_resource type="Resource" id="Resource_ehecy"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_q7xxx"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_ehecy")])
+
+[sub_resource type="Resource" id="Resource_d2upq"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_tw6dj"]
+script = ExtResource("4_80fge")
+offset = 13
+quant = 32
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_d2upq")])
+
+[sub_resource type="Resource" id="Resource_507oy"]
+script = ExtResource("4_80fge")
+offset = 11
+quant = 16
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_d2upq")])
+
+[sub_resource type="Resource" id="Resource_vr0bw"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_vsods"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_vr0bw")])
+
+[sub_resource type="Resource" id="Resource_cshbn"]
+script = ExtResource("4_80fge")
+offset = 13
+quant = 16
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_vr0bw")])
+
+[sub_resource type="Resource" id="Resource_guxu6"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_q1rms"]
+script = ExtResource("4_80fge")
+offset = 7
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_guxu6")])
+
+[sub_resource type="Resource" id="Resource_ifm5w"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_fxcax"]
+script = ExtResource("4_80fge")
+offset = 15
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_ifm5w")])
+
+[sub_resource type="Resource" id="Resource_q821v"]
+script = ExtResource("3_ieuhw")
+measure = 46
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_bhh1f"), SubResource("Resource_4rt78"), SubResource("Resource_q7xxx"), SubResource("Resource_tw6dj"), SubResource("Resource_507oy"), SubResource("Resource_vsods"), SubResource("Resource_cshbn"), SubResource("Resource_q1rms"), SubResource("Resource_fxcax")])
+
+[sub_resource type="Resource" id="Resource_471ue"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_3802k"]
+script = ExtResource("4_80fge")
+quant = 1
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_471ue")])
+
+[sub_resource type="Resource" id="Resource_vpg4k"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_6epov"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_vpg4k")])
+
+[sub_resource type="Resource" id="Resource_mmr4n"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_617vy"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_mmr4n")])
+
+[sub_resource type="Resource" id="Resource_kbukn"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_ipn70"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_kbukn")])
+
+[sub_resource type="Resource" id="Resource_j70nh"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_83amj"]
+script = ExtResource("4_80fge")
+offset = 2
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_j70nh")])
+
+[sub_resource type="Resource" id="Resource_nuchw"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_jikuf"]
+script = ExtResource("4_80fge")
+offset = 5
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_nuchw")])
+
+[sub_resource type="Resource" id="Resource_fqoxd"]
+script = ExtResource("4_80fge")
+offset = 13
+quant = 16
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_nuchw")])
+
+[sub_resource type="Resource" id="Resource_36ma6"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_bfose"]
+script = ExtResource("4_80fge")
+offset = 7
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_36ma6")])
+
+[sub_resource type="Resource" id="Resource_4rmu3"]
+script = ExtResource("3_ieuhw")
+measure = 47
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_3802k"), SubResource("Resource_6epov"), SubResource("Resource_617vy"), SubResource("Resource_ipn70"), SubResource("Resource_83amj"), SubResource("Resource_jikuf"), SubResource("Resource_fqoxd"), SubResource("Resource_bfose")])
+
+[sub_resource type="Resource" id="Resource_4jf2i"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_d42i0"]
+script = ExtResource("4_80fge")
+quant = 1
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_4jf2i")])
+
+[sub_resource type="Resource" id="Resource_u84ua"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_2lxqp"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_u84ua")])
+
+[sub_resource type="Resource" id="Resource_gojyr"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_6e8ox"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_gojyr")])
+
+[sub_resource type="Resource" id="Resource_wxqx6"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_t2jyo"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_wxqx6")])
+
+[sub_resource type="Resource" id="Resource_x8fwb"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_knopg"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_x8fwb")])
+
+[sub_resource type="Resource" id="Resource_onbyn"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_s5i1q"]
+script = ExtResource("4_80fge")
+offset = 5
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_onbyn")])
+
+[sub_resource type="Resource" id="Resource_808yw"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_qo1av"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_808yw")])
+
+[sub_resource type="Resource" id="Resource_lpp4g"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_ncr7e"]
+script = ExtResource("4_80fge")
+offset = 7
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_lpp4g")])
+
+[sub_resource type="Resource" id="Resource_itb0g"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_oos1v"]
+script = ExtResource("4_80fge")
+offset = 2
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_itb0g")])
+
+[sub_resource type="Resource" id="Resource_hve7c"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_s1g3k"]
+script = ExtResource("4_80fge")
+offset = 9
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_hve7c")])
+
+[sub_resource type="Resource" id="Resource_5goxo"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_83fb6"]
+script = ExtResource("4_80fge")
+offset = 5
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_5goxo")])
+
+[sub_resource type="Resource" id="Resource_080uh"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_w1otu"]
+script = ExtResource("4_80fge")
+offset = 11
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_080uh")])
+
+[sub_resource type="Resource" id="Resource_ki3eb"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_8121h"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_ki3eb")])
+
+[sub_resource type="Resource" id="Resource_10irb"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_vn3og"]
+script = ExtResource("4_80fge")
+offset = 13
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_10irb")])
+
+[sub_resource type="Resource" id="Resource_wx5j7"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_1x58m"]
+script = ExtResource("4_80fge")
+offset = 7
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_wx5j7")])
+
+[sub_resource type="Resource" id="Resource_bd0ut"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_2cpq4"]
+script = ExtResource("4_80fge")
+offset = 15
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_bd0ut")])
+
+[sub_resource type="Resource" id="Resource_vaxyb"]
+script = ExtResource("3_ieuhw")
+measure = 48
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_d42i0"), SubResource("Resource_2lxqp"), SubResource("Resource_6e8ox"), SubResource("Resource_t2jyo"), SubResource("Resource_knopg"), SubResource("Resource_s5i1q"), SubResource("Resource_qo1av"), SubResource("Resource_ncr7e"), SubResource("Resource_oos1v"), SubResource("Resource_s1g3k"), SubResource("Resource_83fb6"), SubResource("Resource_w1otu"), SubResource("Resource_8121h"), SubResource("Resource_vn3og"), SubResource("Resource_1x58m"), SubResource("Resource_2cpq4")])
+
+[sub_resource type="Resource" id="Resource_cn4t1"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_pk1wd"]
+script = ExtResource("4_80fge")
+quant = 1
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_cn4t1")])
+
+[sub_resource type="Resource" id="Resource_wfmmy"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_nxe8q"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_wfmmy")])
+
+[sub_resource type="Resource" id="Resource_3ebg5"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_1r54e"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_3ebg5")])
+
+[sub_resource type="Resource" id="Resource_xefq4"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_ahvgp"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_xefq4")])
+
+[sub_resource type="Resource" id="Resource_m1jxu"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_8j7tf"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_m1jxu")])
+
+[sub_resource type="Resource" id="Resource_43h26"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_gqbvw"]
+script = ExtResource("4_80fge")
+offset = 5
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_43h26")])
+
+[sub_resource type="Resource" id="Resource_2eapl"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_nffct"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_2eapl")])
+
+[sub_resource type="Resource" id="Resource_l7yij"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_fhulh"]
+script = ExtResource("4_80fge")
+offset = 7
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_l7yij")])
+
+[sub_resource type="Resource" id="Resource_br03c"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_5nakb"]
+script = ExtResource("4_80fge")
+offset = 2
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_br03c")])
+
+[sub_resource type="Resource" id="Resource_j7fr4"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_j0igd"]
+script = ExtResource("4_80fge")
+offset = 9
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_j7fr4")])
+
+[sub_resource type="Resource" id="Resource_h0k7t"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_saca2"]
+script = ExtResource("4_80fge")
+offset = 5
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_h0k7t")])
+
+[sub_resource type="Resource" id="Resource_bt0fx"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_nj5tw"]
+script = ExtResource("4_80fge")
+offset = 11
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_bt0fx")])
+
+[sub_resource type="Resource" id="Resource_fgcg8"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_5vf5v"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_fgcg8")])
+
+[sub_resource type="Resource" id="Resource_skeee"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_wrrwt"]
+script = ExtResource("4_80fge")
+offset = 13
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_skeee")])
+
+[sub_resource type="Resource" id="Resource_d4lee"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_uoth2"]
+script = ExtResource("4_80fge")
+offset = 7
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_d4lee")])
+
+[sub_resource type="Resource" id="Resource_qm2mn"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_75fyl"]
+script = ExtResource("4_80fge")
+offset = 15
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_qm2mn")])
+
+[sub_resource type="Resource" id="Resource_3ts01"]
+script = ExtResource("3_ieuhw")
+measure = 49
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_pk1wd"), SubResource("Resource_nxe8q"), SubResource("Resource_1r54e"), SubResource("Resource_ahvgp"), SubResource("Resource_8j7tf"), SubResource("Resource_gqbvw"), SubResource("Resource_nffct"), SubResource("Resource_fhulh"), SubResource("Resource_5nakb"), SubResource("Resource_j0igd"), SubResource("Resource_saca2"), SubResource("Resource_nj5tw"), SubResource("Resource_5vf5v"), SubResource("Resource_wrrwt"), SubResource("Resource_uoth2"), SubResource("Resource_75fyl")])
+
+[sub_resource type="Resource" id="Resource_jdibq"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_yxqu5"]
+script = ExtResource("4_80fge")
+offset = 2
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_jdibq")])
+
+[sub_resource type="Resource" id="Resource_54os2"]
+script = ExtResource("4_80fge")
+offset = 15
+quant = 16
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_jdibq")])
+
+[sub_resource type="Resource" id="Resource_ojqof"]
+script = ExtResource("3_ieuhw")
+measure = 50
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_yxqu5"), SubResource("Resource_54os2")])
+
+[sub_resource type="Resource" id="Resource_0xrnx"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_e1qj1"]
+script = ExtResource("4_80fge")
+quant = 1
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_0xrnx")])
+
+[sub_resource type="Resource" id="Resource_q8wly"]
+script = ExtResource("4_80fge")
+offset = 7
+quant = 16
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_0xrnx")])
+
+[sub_resource type="Resource" id="Resource_ephih"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_d861o"]
+script = ExtResource("4_80fge")
+offset = 2
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_ephih")])
+
+[sub_resource type="Resource" id="Resource_pl1ht"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 4
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_ephih")])
+
+[sub_resource type="Resource" id="Resource_sy865"]
+script = ExtResource("3_ieuhw")
+measure = 51
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_e1qj1"), SubResource("Resource_q8wly"), SubResource("Resource_d861o"), SubResource("Resource_pl1ht")])
+
+[sub_resource type="Resource" id="Resource_5aajo"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_81034"]
+script = ExtResource("4_80fge")
+quant = 1
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_5aajo")])
+
+[sub_resource type="Resource" id="Resource_o7usm"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_yqn66"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_o7usm")])
+
+[sub_resource type="Resource" id="Resource_5c10r"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_lan37"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_5c10r")])
+
+[sub_resource type="Resource" id="Resource_exj44"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_vvo3b"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_exj44")])
+
+[sub_resource type="Resource" id="Resource_3a6dq"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_j2udg"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_3a6dq")])
+
+[sub_resource type="Resource" id="Resource_b0rf8"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_0k0k6"]
+script = ExtResource("4_80fge")
+offset = 5
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_b0rf8")])
+
+[sub_resource type="Resource" id="Resource_3lyw5"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_p8bqf"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_3lyw5")])
+
+[sub_resource type="Resource" id="Resource_xxctm"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_6opwy"]
+script = ExtResource("4_80fge")
+offset = 7
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_xxctm")])
+
+[sub_resource type="Resource" id="Resource_hby0s"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_l5412"]
+script = ExtResource("4_80fge")
+offset = 2
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_hby0s")])
+
+[sub_resource type="Resource" id="Resource_r7200"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_w4y2c"]
+script = ExtResource("4_80fge")
+offset = 9
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_r7200")])
+
+[sub_resource type="Resource" id="Resource_jepax"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_vh8eb"]
+script = ExtResource("4_80fge")
+offset = 5
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_jepax")])
+
+[sub_resource type="Resource" id="Resource_7exmp"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_pvkmb"]
+script = ExtResource("4_80fge")
+offset = 11
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_7exmp")])
+
+[sub_resource type="Resource" id="Resource_3rd0g"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_4m4ik"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_3rd0g")])
+
+[sub_resource type="Resource" id="Resource_4me4v"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_1dlph"]
+script = ExtResource("4_80fge")
+offset = 13
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_4me4v")])
+
+[sub_resource type="Resource" id="Resource_tthfa"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_pu05o"]
+script = ExtResource("4_80fge")
+offset = 7
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_tthfa")])
+
+[sub_resource type="Resource" id="Resource_otnwm"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_n21bf"]
+script = ExtResource("4_80fge")
+offset = 15
+quant = 16
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_otnwm")])
+
+[sub_resource type="Resource" id="Resource_8fc7o"]
+script = ExtResource("3_ieuhw")
+measure = 52
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_81034"), SubResource("Resource_yqn66"), SubResource("Resource_lan37"), SubResource("Resource_vvo3b"), SubResource("Resource_j2udg"), SubResource("Resource_0k0k6"), SubResource("Resource_p8bqf"), SubResource("Resource_6opwy"), SubResource("Resource_l5412"), SubResource("Resource_w4y2c"), SubResource("Resource_vh8eb"), SubResource("Resource_pvkmb"), SubResource("Resource_4m4ik"), SubResource("Resource_1dlph"), SubResource("Resource_pu05o"), SubResource("Resource_n21bf")])
+
+[sub_resource type="Resource" id="Resource_dplkr"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_2jaka"]
+script = ExtResource("4_80fge")
+quant = 1
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_dplkr")])
+
+[sub_resource type="Resource" id="Resource_mp1x8"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_3eqpj"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 12
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_mp1x8")])
+
+[sub_resource type="Resource" id="Resource_pn27x"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_pg1vc"]
+script = ExtResource("4_80fge")
+offset = 2
+quant = 12
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_pn27x")])
+
+[sub_resource type="Resource" id="Resource_s8ynm"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_anrl1"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_s8ynm")])
+
+[sub_resource type="Resource" id="Resource_i36fq"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_gwh3h"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 3
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_i36fq")])
+
+[sub_resource type="Resource" id="Resource_jsnk6"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_gqtih"]
+script = ExtResource("4_80fge")
+offset = 5
+quant = 12
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_jsnk6")])
+
+[sub_resource type="Resource" id="Resource_a20ea"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_whudb"]
+script = ExtResource("4_80fge")
+offset = 2
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_a20ea")])
+
+[sub_resource type="Resource" id="Resource_0uht1"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_ntluh"]
+script = ExtResource("4_80fge")
+offset = 7
+quant = 12
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_0uht1")])
+
+[sub_resource type="Resource" id="Resource_f5omw"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_hrnjy"]
+script = ExtResource("4_80fge")
+offset = 2
+quant = 3
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_f5omw")])
+
+[sub_resource type="Resource" id="Resource_l6qra"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_vybd7"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_l6qra")])
+
+[sub_resource type="Resource" id="Resource_sj4f3"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_fsbhs"]
+script = ExtResource("4_80fge")
+offset = 10
+quant = 12
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_sj4f3")])
+
+[sub_resource type="Resource" id="Resource_8fxbc"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_7a16w"]
+script = ExtResource("4_80fge")
+offset = 11
+quant = 12
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_8fxbc")])
+
+[sub_resource type="Resource" id="Resource_t2udd"]
+script = ExtResource("3_ieuhw")
+measure = 53
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_2jaka"), SubResource("Resource_3eqpj"), SubResource("Resource_pg1vc"), SubResource("Resource_anrl1"), SubResource("Resource_gwh3h"), SubResource("Resource_gqtih"), SubResource("Resource_whudb"), SubResource("Resource_ntluh"), SubResource("Resource_hrnjy"), SubResource("Resource_vybd7"), SubResource("Resource_fsbhs"), SubResource("Resource_7a16w")])
+
+[sub_resource type="Resource" id="Resource_103tv"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_8igwl"]
+script = ExtResource("4_80fge")
+quant = 1
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_103tv")])
+
+[sub_resource type="Resource" id="Resource_6iawo"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 8
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_103tv")])
+
+[sub_resource type="Resource" id="Resource_2eao2"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_upq2a"]
+script = ExtResource("4_80fge")
+offset = 2
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_2eao2")])
+
+[sub_resource type="Resource" id="Resource_rds7n"]
+script = ExtResource("4_80fge")
+offset = 7
+quant = 8
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_2eao2")])
+
+[sub_resource type="Resource" id="Resource_uapjk"]
+script = ExtResource("3_ieuhw")
+measure = 54
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_8igwl"), SubResource("Resource_6iawo"), SubResource("Resource_upq2a"), SubResource("Resource_rds7n")])
+
+[sub_resource type="Resource" id="Resource_13034"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_caqxo"]
+script = ExtResource("4_80fge")
+quant = 1
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_13034")])
+
+[sub_resource type="Resource" id="Resource_86fif"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 8
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_13034")])
+
+[sub_resource type="Resource" id="Resource_0383n"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_lblrr"]
+script = ExtResource("4_80fge")
+offset = 2
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_0383n")])
+
+[sub_resource type="Resource" id="Resource_6j8qh"]
+script = ExtResource("4_80fge")
+offset = 7
+quant = 8
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_0383n")])
+
+[sub_resource type="Resource" id="Resource_ojfih"]
+script = ExtResource("3_ieuhw")
+measure = 55
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_caqxo"), SubResource("Resource_86fif"), SubResource("Resource_lblrr"), SubResource("Resource_6j8qh")])
+
+[sub_resource type="Resource" id="Resource_f1u7d"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_0gm3y"]
+script = ExtResource("4_80fge")
+quant = 1
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_f1u7d")])
+
+[sub_resource type="Resource" id="Resource_gux25"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_hfoie"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_gux25")])
+
+[sub_resource type="Resource" id="Resource_ea1aa"]
+script = ExtResource("4_80fge")
+offset = 7
+quant = 16
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_gux25")])
+
+[sub_resource type="Resource" id="Resource_tqs2i"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_5bqs1"]
+script = ExtResource("4_80fge")
+offset = 2
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_tqs2i")])
+
+[sub_resource type="Resource" id="Resource_3e080"]
+script = ExtResource("4_80fge")
+offset = 11
+quant = 16
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_tqs2i")])
+
+[sub_resource type="Resource" id="Resource_nixnl"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_mcgfo"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_nixnl")])
+
+[sub_resource type="Resource" id="Resource_q7p2h"]
+script = ExtResource("4_80fge")
+offset = 15
+quant = 16
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_nixnl")])
+
+[sub_resource type="Resource" id="Resource_gk70f"]
+script = ExtResource("3_ieuhw")
+measure = 56
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_0gm3y"), SubResource("Resource_hfoie"), SubResource("Resource_ea1aa"), SubResource("Resource_5bqs1"), SubResource("Resource_3e080"), SubResource("Resource_mcgfo"), SubResource("Resource_q7p2h")])
+
+[sub_resource type="Resource" id="Resource_dbocn"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_476rs"]
+script = ExtResource("4_80fge")
+quant = 1
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_dbocn")])
+
+[sub_resource type="Resource" id="Resource_fpray"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_ppft2"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_fpray")])
+
+[sub_resource type="Resource" id="Resource_bibsm"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_wds7x"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_bibsm")])
+
+[sub_resource type="Resource" id="Resource_u3yiv"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_ee6r6"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_u3yiv")])
+
+[sub_resource type="Resource" id="Resource_v2ybs"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_dwnx6"]
+script = ExtResource("4_80fge")
+offset = 2
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_v2ybs")])
+
+[sub_resource type="Resource" id="Resource_5wqs8"]
+script = ExtResource("4_80fge")
+offset = 11
+quant = 16
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_v2ybs")])
+
+[sub_resource type="Resource" id="Resource_c1uf7"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_qpao4"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_c1uf7")])
+
+[sub_resource type="Resource" id="Resource_xaybh"]
+script = ExtResource("4_80fge")
+offset = 15
+quant = 16
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_c1uf7")])
+
+[sub_resource type="Resource" id="Resource_p84h0"]
+script = ExtResource("3_ieuhw")
+measure = 57
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_476rs"), SubResource("Resource_ppft2"), SubResource("Resource_wds7x"), SubResource("Resource_ee6r6"), SubResource("Resource_dwnx6"), SubResource("Resource_5wqs8"), SubResource("Resource_qpao4"), SubResource("Resource_xaybh")])
+
+[sub_resource type="Resource" id="Resource_baub2"]
+script = ExtResource("4_80fge")
+quant = 1
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_f1u7d")])
+
+[sub_resource type="Resource" id="Resource_cr0c8"]
+script = ExtResource("3_ieuhw")
+measure = 58
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_baub2")])
+
+[sub_resource type="Resource" id="Resource_6toft"]
+script = ExtResource("5_w46vx")
+id = "mania_lane0"
+
+[sub_resource type="Resource" id="Resource_cl7mb"]
+script = ExtResource("4_80fge")
+quant = 1
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_6toft")])
+
+[sub_resource type="Resource" id="Resource_bywgh"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_jo6d0"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_bywgh")])
+
+[sub_resource type="Resource" id="Resource_kt37l"]
+script = ExtResource("4_80fge")
+offset = 7
+quant = 16
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_bywgh")])
+
+[sub_resource type="Resource" id="Resource_53f0h"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_jl3oy"]
+script = ExtResource("4_80fge")
+offset = 2
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_53f0h")])
+
+[sub_resource type="Resource" id="Resource_e40dd"]
+script = ExtResource("4_80fge")
+offset = 11
+quant = 16
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_53f0h")])
+
+[sub_resource type="Resource" id="Resource_w1llw"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_28b1b"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_w1llw")])
+
+[sub_resource type="Resource" id="Resource_sckmn"]
+script = ExtResource("4_80fge")
+offset = 15
+quant = 16
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_w1llw")])
+
+[sub_resource type="Resource" id="Resource_ulcrd"]
+script = ExtResource("3_ieuhw")
+measure = 60
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_cl7mb"), SubResource("Resource_jo6d0"), SubResource("Resource_kt37l"), SubResource("Resource_jl3oy"), SubResource("Resource_e40dd"), SubResource("Resource_28b1b"), SubResource("Resource_sckmn")])
+
+[sub_resource type="Resource" id="Resource_t66il"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_ijhka"]
+script = ExtResource("4_80fge")
+quant = 1
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_t66il")])
+
+[sub_resource type="Resource" id="Resource_3dmt7"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_c4e5m"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_3dmt7")])
+
+[sub_resource type="Resource" id="Resource_86k3u"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_bm248"]
+script = ExtResource("4_80fge")
+offset = 1
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_86k3u")])
+
+[sub_resource type="Resource" id="Resource_fm4vk"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_e1twi"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 8
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_fm4vk")])
+
+[sub_resource type="Resource" id="Resource_ppnhv"]
+script = ExtResource("4_80fge")
+offset = 7
+quant = 16
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_6toft")])
+
+[sub_resource type="Resource" id="Resource_dicen"]
+script = ExtResource("5_w46vx")
+id = "mania_lane1"
+
+[sub_resource type="Resource" id="Resource_yas5k"]
+script = ExtResource("5_w46vx")
+id = "mania_lane2"
+
+[sub_resource type="Resource" id="Resource_coq4c"]
+script = ExtResource("4_80fge")
+offset = 2
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_dicen"), SubResource("Resource_yas5k")])
+
+[sub_resource type="Resource" id="Resource_sco84"]
+script = ExtResource("4_80fge")
+offset = 11
+quant = 16
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_yas5k")])
+
+[sub_resource type="Resource" id="Resource_rehb4"]
+script = ExtResource("5_w46vx")
+id = "mania_lane3"
+
+[sub_resource type="Resource" id="Resource_31u20"]
+script = ExtResource("4_80fge")
+offset = 3
+quant = 4
+starts = Array[ExtResource("5_w46vx")]([SubResource("Resource_rehb4")])
+
+[sub_resource type="Resource" id="Resource_q5knx"]
+script = ExtResource("4_80fge")
+offset = 15
+quant = 16
+ends = Array[ExtResource("5_w46vx")]([SubResource("Resource_dicen"), SubResource("Resource_rehb4")])
+
+[sub_resource type="Resource" id="Resource_tp605"]
+script = ExtResource("3_ieuhw")
+measure = 61
+rows = Array[ExtResource("4_80fge")]([SubResource("Resource_ijhka"), SubResource("Resource_c4e5m"), SubResource("Resource_bm248"), SubResource("Resource_e1twi"), SubResource("Resource_ppnhv"), SubResource("Resource_coq4c"), SubResource("Resource_sco84"), SubResource("Resource_31u20"), SubResource("Resource_q5knx")])
+
+[resource]
+script = ExtResource("1_g3r0h")
+scroll_multiplier = 1.06672
+sections = Array[ExtResource("3_ieuhw")]([SubResource("Resource_qatxb"), SubResource("Resource_5m22e"), SubResource("Resource_w0ixw"), SubResource("Resource_kghbx"), SubResource("Resource_a4c5a"), SubResource("Resource_184jf"), SubResource("Resource_ruwv2"), SubResource("Resource_3r7xn"), SubResource("Resource_sm8u2"), SubResource("Resource_d8wcp"), SubResource("Resource_82ugp"), SubResource("Resource_2i7g3"), SubResource("Resource_pohlf"), SubResource("Resource_js2do"), SubResource("Resource_wlw6g"), SubResource("Resource_sbckr"), SubResource("Resource_wubfr"), SubResource("Resource_o4dii"), SubResource("Resource_5pyot"), SubResource("Resource_aedbf"), SubResource("Resource_uyjca"), SubResource("Resource_b4tb5"), SubResource("Resource_38fio"), SubResource("Resource_8566n"), SubResource("Resource_u61r5"), SubResource("Resource_aada8"), SubResource("Resource_w8xq7"), SubResource("Resource_v8nlc"), SubResource("Resource_q821v"), SubResource("Resource_4rmu3"), SubResource("Resource_vaxyb"), SubResource("Resource_3ts01"), SubResource("Resource_ojqof"), SubResource("Resource_sy865"), SubResource("Resource_8fc7o"), SubResource("Resource_t2udd"), SubResource("Resource_uapjk"), SubResource("Resource_ojfih"), SubResource("Resource_gk70f"), SubResource("Resource_p84h0"), SubResource("Resource_cr0c8"), SubResource("Resource_ulcrd"), SubResource("Resource_tp605")])
+scroll_velocities = Array[ExtResource("2_efxyq")]([SubResource("Resource_mm0mt")])
