@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://bte2jyircefco"]
 
 [ext_resource type="Script" uid="uid://c7espnyhcgtth" path="res://addons/rubicon/scripts/scene/game/rubicon_level.gd" id="1_0ktul"]
-[ext_resource type="Script" uid="uid://bc3yyfgu0v8yh" path="res://addons/rubicon/scripts/data/rubicon_level_metadata_difficulty.gd" id="2_xla0l"]
-[ext_resource type="Script" uid="uid://bn0j3jpwu1e0p" path="res://addons/rubicon/scripts/data/rubicon_level_metadata.gd" id="3_y6wax"]
-[ext_resource type="Script" uid="uid://c1dyvxe4okjkv" path="res://addons/rubicon/scripts/data/rubicon_time_change.gd" id="4_gd4mu"]
+[ext_resource type="Resource" uid="uid://dwekmput7mpyr" path="res://songs/test/data/meta.tres" id="2_4gsy0"]
 [ext_resource type="Script" uid="uid://ca1311fn5lngq" path="res://addons/rubicon/scripts/scene/rubicon_level_clock.gd" id="5_fkl2l"]
+[ext_resource type="Script" uid="uid://doa6wdbs6o6d6" path="res://addons/rubicon_extras/scripts/game/rubicon_game_over_redirect.gd" id="5_ssmmx"]
 [ext_resource type="AudioStream" uid="uid://c47s5rt0vjh0q" path="res://songs/test/resources/Inst.ogg" id="6_0cyru"]
+[ext_resource type="PackedScene" uid="uid://bdaomdryncxmw" path="res://resources/levels/game_over/bf_game_over.tscn" id="6_4way8"]
 [ext_resource type="AudioStream" uid="uid://i1jw6ewumun6" path="res://songs/test/resources/Vocals.ogg" id="7_um27r"]
 [ext_resource type="Script" uid="uid://cl7qcepwh0ty5" path="res://addons/rubicon/scripts/scene/game/rubicon_level_song.gd" id="8_67mca"]
 [ext_resource type="PackedScene" uid="uid://do2qvv4wl764d" path="res://resources/levels/maps/fnf_stage.tscn" id="9_1qbvm"]
@@ -14,24 +14,14 @@
 [ext_resource type="Script" uid="uid://dk0ffxu4bdk3c" path="res://addons/rubicon_extras/scripts/camera/rubicon_position_setter.gd" id="12_k7grs"]
 [ext_resource type="Script" uid="uid://bcy0fvr2gilvq" path="res://addons/rubicon_extras/scripts/camera/rubicon_camera_bumper.gd" id="13_euuo4"]
 [ext_resource type="Script" uid="uid://dl1v7li3unik0" path="res://addons/rubicon/scripts/scene/game/modules/rubicon_health_module.gd" id="14_igsps"]
+[ext_resource type="Resource" uid="uid://m5fq7cbgv345" path="res://songs/test/data/chart_opponent.tres" id="15_4way8"]
 [ext_resource type="PackedScene" uid="uid://c2fn4h7rdtf8" path="res://resources/levels/ui/funkin/hud_funkin.tscn" id="15_ssmmx"]
 [ext_resource type="Script" uid="uid://dpaagofnwlljw" path="res://addons/rubicon/scripts/scene/game/rubicon_level_note_controller.gd" id="17_aijgg"]
-[ext_resource type="Resource" uid="uid://x5y6hbeus00a" path="res://songs/test/data/test_Opponent.tres" id="18_x8f7e"]
+[ext_resource type="Resource" uid="uid://cwdd84d5ly63w" path="res://songs/test/data/chart_player.tres" id="18_0ktul"]
 [ext_resource type="PackedScene" uid="uid://cnjbaigs5x5hs" path="res://resources/levels/ui/funkin/mania/Lane.tscn" id="20_y6wax"]
 [ext_resource type="Resource" uid="uid://d3gd5egsmfwfp" path="res://addons/rubicon_mania/resources/default_input_map.tres" id="21_ssmmx"]
 [ext_resource type="Resource" uid="uid://b248dinmb0vlb" path="res://resources/levels/ui/funkin/funkin_note_override.tres" id="22_0ktul"]
 [ext_resource type="PackedScene" uid="uid://dslpk7i6qqjdl" path="res://resources/levels/ui/funkin/components/funkin_note_splash.tscn" id="22_4way8"]
-[ext_resource type="Resource" uid="uid://csifqf5pyurw8" path="res://songs/test/data/test_Player.tres" id="22_7o1jy"]
-
-[sub_resource type="Resource" id="Resource_pwsoq"]
-script = ExtResource("4_gd4mu")
-bpm = 150.0
-metadata/_custom_type_script = "uid://c1dyvxe4okjkv"
-
-[sub_resource type="Resource" id="Resource_gjc7t"]
-script = ExtResource("3_y6wax")
-title = "Test"
-time_changes = Array[ExtResource("4_gd4mu")]([SubResource("Resource_pwsoq")])
 
 [sub_resource type="Animation" id="Animation_hmr2h"]
 resource_name = "scene"
@@ -57,7 +47,7 @@ _data = {
 
 [node name="Test" type="Node2D" unique_id=1207632882]
 script = ExtResource("1_0ktul")
-metadata = SubResource("Resource_gjc7t")
+metadata = ExtResource("2_4gsy0")
 metadata/_custom_type_script = "uid://c7espnyhcgtth"
 
 [node name="RubiconLevelClock" type="Node" parent="." unique_id=39912151]
@@ -69,17 +59,31 @@ callback_mode_discrete = 2
 libraries/ = SubResource("AnimationLibrary_qunsj")
 autoplay = &"scene"
 
-[node name="RubiconLevelSongModule" type="Node" parent="." unique_id=112667348 node_paths=PackedStringArray("audio_players", "sync_reference_player")]
+[node name="Modules" type="Node" parent="." unique_id=413050811]
+
+[node name="RubiconHealthModule" type="Node" parent="Modules" unique_id=2053710346 node_paths=PackedStringArray("note_controller")]
+script = ExtResource("14_igsps")
+note_controller = NodePath("../../UILayer/UI/Player")
+metadata/_custom_type_script = "uid://dl1v7li3unik0"
+
+[node name="RubiconGameOverRedirect" type="Node" parent="Modules" unique_id=1620031663 node_paths=PackedStringArray("health_module", "character", "camera")]
+script = ExtResource("5_ssmmx")
+health_module = NodePath("../RubiconHealthModule")
+game_over_scene = ExtResource("6_4way8")
+character = NodePath("../../Stage/bf")
+camera = NodePath("../../RubiconInterpolatedCamera2D")
+
+[node name="RubiconLevelSong" type="Node" parent="Modules" unique_id=112667348 node_paths=PackedStringArray("audio_players", "sync_reference_player")]
 script = ExtResource("8_67mca")
 audio_players = [NodePath("Instrumental"), NodePath("Vocals")]
 sync_reference_player = NodePath("Instrumental")
 metadata/_custom_type_script = "uid://cl7qcepwh0ty5"
 
-[node name="Instrumental" type="AudioStreamPlayer" parent="RubiconLevelSongModule" unique_id=594523549]
+[node name="Instrumental" type="AudioStreamPlayer" parent="Modules/RubiconLevelSong" unique_id=594523549]
 stream = ExtResource("6_0cyru")
 bus = &"Music"
 
-[node name="Vocals" type="AudioStreamPlayer" parent="RubiconLevelSongModule" unique_id=551943227]
+[node name="Vocals" type="AudioStreamPlayer" parent="Modules/RubiconLevelSong" unique_id=551943227]
 stream = ExtResource("7_um27r")
 bus = &"Music"
 
@@ -153,18 +157,12 @@ point_map = {
 &"Opponent": NodePath("../../OpponentCameraPoint"),
 &"Player": NodePath("../../PlayerCameraPoint")
 }
+current_point = null
 metadata/_custom_type_script = "uid://dk0ffxu4bdk3c"
 
 [node name="RubiconCameraBumper" type="Node" parent="RubiconInterpolatedCamera2D" unique_id=1339474565]
 script = ExtResource("13_euuo4")
 metadata/_custom_type_script = "uid://bcy0fvr2gilvq"
-
-[node name="RubiconHealthModule" type="Node" parent="." unique_id=2053710346 node_paths=PackedStringArray("note_controller")]
-script = ExtResource("14_igsps")
-note_controller = NodePath("../UILayer/UI/Player")
-starting_health = 50.0
-starting_health = 50.0
-metadata/_custom_type_script = "uid://dl1v7li3unik0"
 
 [node name="UILayer" type="CanvasLayer" parent="." unique_id=2086294426]
 
@@ -181,24 +179,26 @@ metadata/_edit_lock_ = true
 layout_mode = 1
 
 [node name="HealthBar" parent="UILayer/UI/FunkinHUD" index="0" unique_id=2000574413 node_paths=PackedStringArray("health_module")]
-health_module = NodePath("../../../../RubiconHealthModule")
+health_module = NodePath("../../../../Modules/RubiconHealthModule")
 
 [node name="HealthIconBumper" parent="UILayer/UI/FunkinHUD/HealthBar" index="0" unique_id=1753206126 node_paths=PackedStringArray("rubicon_level")]
 rubicon_level = NodePath("../../../../..")
 
-[node name="GroupFirst" parent="UILayer/UI/FunkinHUD/HealthBar/Path2D/PathFollow2D" parent_id_path=PackedInt32Array(814096794, 2000574413, 1230556197) index="0" unique_id=1136049132]
-scale = Vector2(1.0000025, 1.0000025)
+[node name="PathFollow2D" parent="UILayer/UI/FunkinHUD/HealthBar/Path2D" parent_id_path=PackedInt32Array(814096794, 2000574413, 772053415) index="0" unique_id=1230556197]
+position = Vector2(441.99988, 7)
+progress = 442.00012
+
+[node name="GroupFirst" parent="UILayer/UI/FunkinHUD/HealthBar/Path2D/PathFollow2D" index="0" unique_id=1136049132]
+scale = Vector2(1.0000001, 1.0000001)
 
 [node name="HealthIconL" parent="UILayer/UI/FunkinHUD/HealthBar/Path2D/PathFollow2D/GroupFirst" index="0" unique_id=2114972775]
 scale = Vector2(1.0000001, 1.0000001)
-frame_progress = 1.0
 
-[node name="GroupSecond" parent="UILayer/UI/FunkinHUD/HealthBar/Path2D/PathFollow2D" parent_id_path=PackedInt32Array(814096794, 2000574413, 1230556197) index="1" unique_id=1253693466]
-scale = Vector2(-1.0000025, 1.0000025)
+[node name="GroupSecond" parent="UILayer/UI/FunkinHUD/HealthBar/Path2D/PathFollow2D" index="1" unique_id=1253693466]
+scale = Vector2(-1.0000001, 1.0000001)
 
 [node name="HealthIconR" parent="UILayer/UI/FunkinHUD/HealthBar/Path2D/PathFollow2D/GroupSecond" index="0" unique_id=500134408]
 scale = Vector2(1.0000001, 1.0000001)
-frame_progress = 1.0
 
 [node name="ScoreText" parent="UILayer/UI/FunkinHUD/HealthBar" index="3" unique_id=1729475052 node_paths=PackedStringArray("level_note_controller")]
 text = "Score: {performance_score_value} - Accuracy: {performance_accuracy_percent}% - Misses: {performance_hits_miss}"
@@ -219,7 +219,7 @@ offset_bottom = -160.0
 grow_horizontal = 2
 grow_vertical = 0
 script = ExtResource("17_aijgg")
-chart = ExtResource("18_x8f7e")
+chart = ExtResource("15_4way8")
 note_overrides = ExtResource("22_0ktul")
 autoplay = true
 
@@ -257,7 +257,7 @@ offset_bottom = -160.0
 grow_horizontal = 2
 grow_vertical = 0
 script = ExtResource("17_aijgg")
-chart = ExtResource("22_7o1jy")
+chart = ExtResource("18_0ktul")
 note_overrides = ExtResource("22_0ktul")
 inputs = ExtResource("21_ssmmx")
 

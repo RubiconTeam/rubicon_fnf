@@ -1,0 +1,249 @@
+[gd_scene format=3 uid="uid://bdaomdryncxmw"]
+
+[ext_resource type="Script" uid="uid://chaq1s8ir1m68" path="res://addons/rubicon_extras/scripts/game/rubicon_game_over_2d.gd" id="1_di6q1"]
+[ext_resource type="AudioStream" uid="uid://d3ordry25gml5" path="res://resources/audio/game_over/sfx_game_over_start.ogg" id="2_h74v0"]
+[ext_resource type="Script" uid="uid://bk8alxtg2qxnl" path="res://addons/rubicon_extras/scripts/camera/rubicon_interpolated_camera_2d.gd" id="2_jx4jo"]
+[ext_resource type="AudioStream" uid="uid://bhtn5xu04ffpb" path="res://resources/audio/game_over/bgm_game_over_loop.ogg" id="3_4ju74"]
+[ext_resource type="SpriteFrames" uid="uid://lbaljojojtc5" path="res://assets/levels/characters/bf/gameover/boyfriend_game_over_frames.tres" id="3_8l56r"]
+[ext_resource type="Script" uid="uid://dl8lmwacbexiu" path="res://addons/rubicon_extras/scripts/game/rubicon_dancer.gd" id="4_4ju74"]
+[ext_resource type="AnimationLibrary" uid="uid://ciab81ow2rmrb" path="res://assets/levels/characters/bf/gameover/boyfriend_game_over_library.tres" id="4_8l56r"]
+[ext_resource type="AudioStream" uid="uid://dnpjdh82ux1kh" path="res://resources/audio/game_over/sfx_game_over_finish.ogg" id="4_17s6l"]
+
+[sub_resource type="Animation" id="Animation_8l56r"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:offset")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_3h64h"]
+_data = {
+&"RESET": SubResource("Animation_8l56r")
+}
+
+[sub_resource type="Animation" id="Animation_4ju74"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../CanvasLayer2/FG:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_3h64h"]
+resource_name = "finish"
+length = 4.625
+step = 0.041666668
+tracks/0/type = "animation"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimatedSprite2D/AnimationPlayer")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"clips": PackedStringArray("boyfriend_game_over_library/death_confirm"),
+"times": PackedFloat32Array(0)
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../CanvasLayer2/FG:color")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1.0833333, 2.7083333),
+"transitions": PackedFloat32Array(1, 1.6245052, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 0), Color(0, 0, 0, 0), Color(0, 0, 0, 1)]
+}
+tracks/2/type = "method"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("..")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(4.625),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"return_to_level"
+}]
+}
+tracks/3/type = "audio"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("../SFXFinish")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("4_17s6l")
+}],
+"times": PackedFloat32Array(0)
+}
+tracks/3/use_blend = true
+
+[sub_resource type="Animation" id="Animation_h74v0"]
+resource_name = "loop"
+length = 0.6
+loop_mode = 1
+step = 0.041666668
+tracks/0/type = "animation"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimatedSprite2D/AnimationPlayer")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"clips": PackedStringArray("boyfriend_game_over_library/death_loop"),
+"times": PackedFloat32Array(0)
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../CanvasLayer2/FG:color")
+tracks/1/interp = 0
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_p0pt7"]
+resource_name = "start"
+length = 2.4166667
+step = 0.041666668
+tracks/0/type = "animation"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimatedSprite2D/AnimationPlayer")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"clips": PackedStringArray("boyfriend_game_over_library/death_start"),
+"times": PackedFloat32Array(0)
+}
+tracks/1/type = "audio"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../SFXStart")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("2_h74v0")
+}],
+"times": PackedFloat32Array(0)
+}
+tracks/1/use_blend = true
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("../CanvasLayer2/FG:color")
+tracks/2/interp = 0
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 0, 0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_h74v0"]
+_data = {
+&"RESET": SubResource("Animation_4ju74"),
+&"finish": SubResource("Animation_3h64h"),
+&"loop": SubResource("Animation_h74v0"),
+&"start": SubResource("Animation_p0pt7")
+}
+
+[node name="BfGameOver" type="Control" unique_id=2133451418 node_paths=PackedStringArray("character", "animation_player", "camera", "bgm_loop")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_di6q1")
+character = NodePath("BFDead")
+animation_player = NodePath("AnimationPlayer")
+camera = NodePath("RubiconInterpolatedCamera2D")
+bgm_loop = NodePath("BGMLoop")
+
+[node name="SFXStart" type="AudioStreamPlayer" parent="." unique_id=1743953511]
+
+[node name="BGMLoop" type="AudioStreamPlayer" parent="." unique_id=2050079445]
+stream = ExtResource("3_4ju74")
+parameters/looping = true
+
+[node name="SFXFinish" type="AudioStreamPlayer" parent="." unique_id=1583937383]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=436517764]
+layer = -1
+
+[node name="BG" type="ColorRect" parent="CanvasLayer" unique_id=1065448083]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="RubiconInterpolatedCamera2D" type="Camera2D" parent="." unique_id=231997992]
+position = Vector2(960, 540)
+script = ExtResource("2_jx4jo")
+position_interpolate_target = Vector2(960, 540)
+rotation_interpolate_enabled = false
+metadata/_custom_type_script = "uid://bk8alxtg2qxnl"
+
+[node name="BFDead" type="Node2D" parent="." unique_id=760203694 node_paths=PackedStringArray("animation_player")]
+position = Vector2(960, 540)
+script = ExtResource("4_4ju74")
+animation_player = NodePath("../AnimationPlayer")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="BFDead" unique_id=25099304]
+sprite_frames = ExtResource("3_8l56r")
+animation = &"death_confirm"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="BFDead/AnimatedSprite2D" unique_id=2006697176]
+libraries/ = SubResource("AnimationLibrary_3h64h")
+libraries/boyfriend_game_over_library = ExtResource("4_8l56r")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=255538624]
+root_node = NodePath("../BFDead")
+libraries/ = SubResource("AnimationLibrary_h74v0")
+autoplay = &"start"
+
+[node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=701151279]
+
+[node name="FG" type="ColorRect" parent="CanvasLayer2" unique_id=253178352]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0)
+
+[connection signal="animation_finished" from="AnimationPlayer" to="." method="_on_animation_finished"]
