@@ -34,10 +34,10 @@ tracks/0/path = NodePath("../RubiconInterpolatedCamera2D/RubiconPositionSetter:c
 tracks/0/interp = 0
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 3.2, 6.4, 9.6, 12.8, 14.4, 16, 17.6, 19.2, 20.8, 22.400002, 24, 25.6, 28.800001, 32, 35.2, 38.4, 41.6, 44.800003, 48, 51.2, 54.4, 57.600002, 60.8, 64, 67.2, 70.40001, 73.59999, 76.799995, 79.99999, 83.19999, 86.39999, 89.59999, 92.79999, 96, 99.2),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"times": PackedFloat32Array(3.2, 6.4, 9.6, 12.8, 14.4, 16, 17.6, 19.2, 20.8, 22.4, 24, 25.6, 28.8, 32, 35.2, 38.4, 41.6, 44.8, 48, 51.2, 57.6, 64, 70.4, 76.8, 80, 83.2, 86.4, 89.6, 92.8, 96, 99.2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
 "update": 0,
-"values": [&"Opponent", &"Player", &"Opponent", &"Player", &"Opponent", &"Player", &"Opponent", &"Player", &"Opponent", &"Player", &"Opponent", &"Player", &"Opponent", &"Player", &"Opponent", &"Player", &"Opponent", &"Player", &"Opponent", &"Player", &"Opponent", &"Player", &"Opponent", &"Player", &"Opponent", &"Player", &"Opponent", &"Player", &"Opponent", &"Player", &"Opponent", &"Player", &"Opponent", &"Player", &"Opponent", &"Player"]
+"values": [&"Player", &"Opponent", &"Player", &"Opponent", &"Player", &"Opponent", &"Player", &"Opponent", &"Player", &"Opponent", &"Player", &"Opponent", &"Player", &"Opponent", &"Player", &"Opponent", &"Player", &"Opponent", &"Player", &"Opponent", &"Player", &"Opponent", &"Player", &"Opponent", &"Player", &"Opponent", &"Player", &"Opponent", &"Player", &"Opponent", &"Player"]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_qunsj"]
@@ -157,7 +157,7 @@ point_map = {
 &"Opponent": NodePath("../../OpponentCameraPoint"),
 &"Player": NodePath("../../PlayerCameraPoint")
 }
-current_point = null
+current_point = &"Opponent"
 metadata/_custom_type_script = "uid://dk0ffxu4bdk3c"
 
 [node name="RubiconCameraBumper" type="Node" parent="RubiconInterpolatedCamera2D" unique_id=1339474565]
@@ -184,18 +184,14 @@ health_module = NodePath("../../../../Modules/RubiconHealthModule")
 [node name="HealthIconBumper" parent="UILayer/UI/FunkinHUD/HealthBar" index="0" unique_id=1753206126 node_paths=PackedStringArray("rubicon_level")]
 rubicon_level = NodePath("../../../../..")
 
-[node name="PathFollow2D" parent="UILayer/UI/FunkinHUD/HealthBar/Path2D" parent_id_path=PackedInt32Array(814096794, 2000574413, 772053415) index="0" unique_id=1230556197]
-position = Vector2(441.99988, 7)
-progress = 442.00012
-
-[node name="GroupFirst" parent="UILayer/UI/FunkinHUD/HealthBar/Path2D/PathFollow2D" index="0" unique_id=1136049132]
-scale = Vector2(1.0000001, 1.0000001)
+[node name="GroupFirst" parent="UILayer/UI/FunkinHUD/HealthBar/Path2D/PathFollow2D" parent_id_path=PackedInt32Array(814096794, 2000574413, 1230556197) index="0" unique_id=1136049132]
+scale = Vector2(1.0199862, 1.0199862)
 
 [node name="HealthIconL" parent="UILayer/UI/FunkinHUD/HealthBar/Path2D/PathFollow2D/GroupFirst" index="0" unique_id=2114972775]
 scale = Vector2(1.0000001, 1.0000001)
 
-[node name="GroupSecond" parent="UILayer/UI/FunkinHUD/HealthBar/Path2D/PathFollow2D" index="1" unique_id=1253693466]
-scale = Vector2(-1.0000001, 1.0000001)
+[node name="GroupSecond" parent="UILayer/UI/FunkinHUD/HealthBar/Path2D/PathFollow2D" parent_id_path=PackedInt32Array(814096794, 2000574413, 1230556197) index="1" unique_id=1253693466]
+scale = Vector2(-1.0199862, 1.0199862)
 
 [node name="HealthIconR" parent="UILayer/UI/FunkinHUD/HealthBar/Path2D/PathFollow2D/GroupSecond" index="0" unique_id=500134408]
 scale = Vector2(1.0000001, 1.0000001)
@@ -239,6 +235,7 @@ layout_mode = 1
 offset_left = 80.0
 offset_right = 80.0
 lane_id = 2
+lane_state = 2
 
 [node name="Lane4" parent="UILayer/UI/Opponent" unique_id=2014267552 instance=ExtResource("20_y6wax")]
 layout_mode = 1
