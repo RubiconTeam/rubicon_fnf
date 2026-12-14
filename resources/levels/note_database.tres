@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="RubiconLevelNoteDatabase" load_steps=5 format=3 uid="uid://bvhsfvptfwijt"]
+[gd_resource type="Resource" script_class="RubiconLevelNoteDatabase" format=3 uid="uid://bvhsfvptfwijt"]
 
 [ext_resource type="Script" uid="uid://cqeah8oc5mldn" path="res://addons/rubicon/scripts/data/game/rubicon_level_note_metadata.gd" id="1_ssml6"]
 [ext_resource type="Script" uid="uid://4uiwwc60wpi3" path="res://addons/rubicon/scripts/data/game/rubicon_level_note_database.gd" id="2_c7mhy"]

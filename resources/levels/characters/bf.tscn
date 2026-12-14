@@ -280,7 +280,6 @@ _data = {
 [node name="bf" type="Node2D" unique_id=657420159 node_paths=PackedStringArray("animation_player")]
 script = ExtResource("1_3fex7")
 animation_player = NodePath("RootAnimationPlayer")
-dancing_animations = Array[StringName]([&"dance_idle"])
 animations = Dictionary[StringName, StringName]({
 &"mania_lane0_miss": &"miss_left",
 &"mania_lane0_sing": &"sing_left",
