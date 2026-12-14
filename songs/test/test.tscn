@@ -22,6 +22,10 @@
 [ext_resource type="Resource" uid="uid://d3gd5egsmfwfp" path="res://addons/rubicon_mania/resources/default_input_map.tres" id="21_ssmmx"]
 [ext_resource type="Resource" uid="uid://b248dinmb0vlb" path="res://resources/levels/ui/funkin/funkin_note_override.tres" id="22_0ktul"]
 [ext_resource type="PackedScene" uid="uid://dslpk7i6qqjdl" path="res://resources/levels/ui/funkin/components/funkin_note_splash.tscn" id="22_4way8"]
+[ext_resource type="PackedScene" uid="uid://chscl7nbju7ds" path="res://resources/levels/ui/funkin/components/funkin_hold_covers.tscn" id="23_0ktul"]
+
+[sub_resource type="Animation" id="Animation_4way8"]
+length = 0.001
 
 [sub_resource type="Animation" id="Animation_hmr2h"]
 resource_name = "scene"
@@ -42,6 +46,7 @@ tracks/0/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_qunsj"]
 _data = {
+&"RESET": SubResource("Animation_4way8"),
 &"scene": SubResource("Animation_hmr2h")
 }
 
@@ -55,7 +60,6 @@ script = ExtResource("5_fkl2l")
 metadata/_custom_type_script = "uid://ca1311fn5lngq"
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="RubiconLevelClock" unique_id=189806761]
-callback_mode_discrete = 2
 libraries/ = SubResource("AnimationLibrary_qunsj")
 autoplay = &"scene"
 
@@ -185,13 +189,13 @@ health_module = NodePath("../../../../Modules/RubiconHealthModule")
 rubicon_level = NodePath("../../../../..")
 
 [node name="GroupFirst" parent="UILayer/UI/FunkinHUD/HealthBar/Path2D/PathFollow2D" parent_id_path=PackedInt32Array(814096794, 2000574413, 1230556197) index="0" unique_id=1136049132]
-scale = Vector2(1.0199862, 1.0199862)
+scale = Vector2(1.0000026, 1.0000026)
 
 [node name="HealthIconL" parent="UILayer/UI/FunkinHUD/HealthBar/Path2D/PathFollow2D/GroupFirst" index="0" unique_id=2114972775]
 scale = Vector2(1.0000001, 1.0000001)
 
 [node name="GroupSecond" parent="UILayer/UI/FunkinHUD/HealthBar/Path2D/PathFollow2D" parent_id_path=PackedInt32Array(814096794, 2000574413, 1230556197) index="1" unique_id=1253693466]
-scale = Vector2(-1.0199862, 1.0199862)
+scale = Vector2(-1.0000026, 1.0000026)
 
 [node name="HealthIconR" parent="UILayer/UI/FunkinHUD/HealthBar/Path2D/PathFollow2D/GroupSecond" index="0" unique_id=500134408]
 scale = Vector2(1.0000001, 1.0000001)
@@ -235,7 +239,6 @@ layout_mode = 1
 offset_left = 80.0
 offset_right = 80.0
 lane_id = 2
-lane_state = 2
 
 [node name="Lane4" parent="UILayer/UI/Opponent" unique_id=2014267552 instance=ExtResource("20_y6wax")]
 layout_mode = 1
@@ -270,6 +273,11 @@ splash_animations = Dictionary[StringName, StringName]({
 &"splash_animation_1": &"splash_left_2"
 })
 
+[node name="FunkinHoldNoteCovers" parent="UILayer/UI/Player/Lane" unique_id=796139607 instance=ExtResource("23_0ktul")]
+layout_mode = 1
+loop_cover_animation = &"left_loop"
+end_cover_animation = &"left_end"
+
 [node name="Lane2" parent="UILayer/UI/Player" unique_id=95199372 instance=ExtResource("20_y6wax")]
 layout_mode = 1
 offset_left = -80.0
@@ -282,6 +290,11 @@ splash_animations = Dictionary[StringName, StringName]({
 &"splash_animation_0": &"splash_down_1",
 &"splash_animation_1": &"splash_down_2"
 })
+
+[node name="FunkinHoldNoteCovers" parent="UILayer/UI/Player/Lane2" unique_id=1155114016 instance=ExtResource("23_0ktul")]
+layout_mode = 1
+loop_cover_animation = &"down_loop"
+end_cover_animation = &"down_end"
 
 [node name="Lane3" parent="UILayer/UI/Player" unique_id=357327897 instance=ExtResource("20_y6wax")]
 layout_mode = 1
@@ -296,6 +309,11 @@ splash_animations = Dictionary[StringName, StringName]({
 &"splash_animation_1": &"splash_up_2"
 })
 
+[node name="FunkinHoldNoteCovers" parent="UILayer/UI/Player/Lane3" unique_id=567325746 instance=ExtResource("23_0ktul")]
+layout_mode = 1
+loop_cover_animation = &"up_loop"
+end_cover_animation = &"up_end"
+
 [node name="Lane4" parent="UILayer/UI/Player" unique_id=1989580582 instance=ExtResource("20_y6wax")]
 layout_mode = 1
 offset_left = 240.0
@@ -308,6 +326,11 @@ splash_animations = Dictionary[StringName, StringName]({
 &"splash_animation_0": &"splash_right_1",
 &"splash_animation_1": &"splash_right_2"
 })
+
+[node name="FunkinHoldNoteCovers" parent="UILayer/UI/Player/Lane4" unique_id=869565592 instance=ExtResource("23_0ktul")]
+layout_mode = 1
+loop_cover_animation = &"right_loop"
+end_cover_animation = &"right_end"
 
 [editable path="UILayer/UI/FunkinHUD"]
 [editable path="UILayer/UI/FunkinHUD/HealthBar"]
