@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Heroic Packer v0.1.7 https://heroicpacker.heroeyad.dev/
+-->
+<TextureAtlas imagePath="hold_note_cover.png" width="512" height="1024" spritePadding="3" borderPadding="1">
+	<SubTexture name="hold_right_end0001" x="261" y="515" width="77" height="35" frameX="-122" frameY="-134" frameWidth="300" frameHeight="400"/>
+	<SubTexture name="hold_right_end0002" x="219" y="366" width="168" height="146" frameX="-72" frameY="-59" frameWidth="300" frameHeight="400"/>
+	<SubTexture name="hold_right_end0003" x="1" y="197" width="215" height="184" frameX="-47" frameY="-56" frameWidth="300" frameHeight="400"/>
+	<SubTexture name="hold_right_end0004" x="1" y="197" width="215" height="184" frameX="-47" frameY="-56" frameWidth="300" frameHeight="400"/>
+	<SubTexture name="hold_right_end0005" x="250" y="171" width="230" height="192" frameX="-44" frameY="-62" frameWidth="300" frameHeight="400"/>
+	<SubTexture name="hold_right_end0006" x="1" y="1" width="246" height="193" frameX="-43" frameY="-78" frameWidth="300" frameHeight="400"/>
+	<SubTexture name="hold_right_end0007" x="250" y="1" width="242" height="167" frameX="-53" frameY="-113" frameWidth="300" frameHeight="400"/>
+	<SubTexture name="hold_right_end0008" x="250" y="1" width="242" height="167" frameX="-53" frameY="-113" frameWidth="300" frameHeight="400"/>
+	<SubTexture name="hold_right_loop0001" x="1" y="542" width="136" height="104" frameX="-95" frameY="-96" frameWidth="300" frameHeight="400"/>
+	<SubTexture name="hold_right_loop0002" x="140" y="542" width="118" height="94" frameX="-101" frameY="-105" frameWidth="300" frameHeight="400"/>
+	<SubTexture name="hold_right_loop0003" x="390" y="460" width="93" height="79" frameX="-115" frameY="-108" frameWidth="300" frameHeight="400"/>
+	<SubTexture name="hold_right_loop0004" x="261" y="515" width="77" height="35" frameX="-122" frameY="-134" frameWidth="300" frameHeight="400"/>
+	<SubTexture name="hold_start0000" x="390" y="366" width="93" height="91" frameX="-111" frameY="-108" frameWidth="300" frameHeight="400"/>
+</TextureAtlas>
