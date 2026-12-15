@@ -41,11 +41,11 @@ offset_right = 499.5
 offset_bottom = 35.5
 grow_horizontal = 2
 grow_vertical = 2
-text = "Score: {score_value} - Accuracy: {accuracy_percent}% - Misses: {misses}"
+text = "Score: {performance_score_value} - Accuracy: {performance_accuracy_percent}% - Misses: {performance_hits_miss}"
 label_settings = SubResource("LabelSettings_ssmmx")
 horizontal_alignment = 1
 script = ExtResource("2_ntt4t")
-unformatted_text = "Score: {score_value} - Accuracy: {accuracy_percent}% - Misses: {misses}"
+unformatted_text = "Score: {performance_score_value} - Accuracy: {performance_accuracy_percent}% - Misses: {performance_hits_miss}"
 
 [node name="RubiconJudgmentSpawner" type="Control" parent="." unique_id=767637979]
 layout_mode = 1
@@ -54,5 +54,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 2
 script = ExtResource("4_eyer8")
 judgment_scene = ExtResource("5_yw6hf")
+metadata/_edit_lock_ = true
