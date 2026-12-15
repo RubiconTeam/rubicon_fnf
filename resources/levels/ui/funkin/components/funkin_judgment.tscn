@@ -1,15 +1,29 @@
 [gd_scene format=3 uid="uid://capw8f5ltr8mo"]
 
-[ext_resource type="Script" uid="uid://d62t527ab1ba" path="res://addons/rubicon/scripts/scene/ui/rubicon_judgment_display.gd" id="1_s46ii"]
+[ext_resource type="Script" uid="uid://fa6f4iklob55" path="res://scripts/levels/ui/funkin/funkin_judgment.gd" id="1_qicta"]
 [ext_resource type="AnimationLibrary" uid="uid://l1cbqj0b4duo" path="res://assets/levels/ui/funkin/judgments/funkin_judgments_library.tres" id="2_bn3ep"]
+[ext_resource type="Shader" uid="uid://chu5eqlb6h2b4" path="res://resources/shaders/gradient_shader.gdshader" id="2_i24ip"]
 [ext_resource type="SpriteFrames" uid="uid://d0ja20codknua" path="res://assets/levels/ui/funkin/judgments/funkin_judgments.res" id="2_qicta"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_nlkbp"]
+shader = ExtResource("2_i24ip")
+shader_parameter/black_color = Color(0.182, 0.185, 0.47, 1)
+shader_parameter/white_color = Color(0.53046924, 0.47242826, 1, 1)
+
+[sub_resource type="Animation" id="Animation_hl8ip"]
+length = 0.001
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_a3nj1"]
+_data = {
+&"RESET": SubResource("Animation_hl8ip")
+}
 
 [sub_resource type="Animation" id="Animation_qicta"]
 length = 0.001
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("AnimatedSprite2D:modulate")
+tracks/0/path = NodePath("VelocityApply/AnimatedSprite2D:modulate")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -24,7 +38,7 @@ length = 0.5
 tracks/0/type = "animation"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("AnimatedSprite2D/AnimationPlayer")
+tracks/0/path = NodePath("VelocityApply/AnimatedSprite2D/AnimationPlayer")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -34,7 +48,7 @@ tracks/0/keys = {
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("AnimatedSprite2D:modulate")
+tracks/1/path = NodePath("VelocityApply/AnimatedSprite2D:modulate")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
@@ -43,13 +57,37 @@ tracks/1/keys = {
 "update": 0,
 "values": [Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
 }
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("VelocityApply/AnimatedSprite2D:material:shader_parameter/black_color")
+tracks/2/interp = 0
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0.305882, 0.0745098, 0.188235, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("VelocityApply/AnimatedSprite2D:material:shader_parameter/white_color")
+tracks/3/interp = 0
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0.85098, 0.223529, 0.215686, 1)]
+}
 
 [sub_resource type="Animation" id="Animation_ifk7x"]
 length = 0.5
 tracks/0/type = "animation"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("AnimatedSprite2D/AnimationPlayer")
+tracks/0/path = NodePath("VelocityApply/AnimatedSprite2D/AnimationPlayer")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -59,7 +97,7 @@ tracks/0/keys = {
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("AnimatedSprite2D:modulate")
+tracks/1/path = NodePath("VelocityApply/AnimatedSprite2D:modulate")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
@@ -68,13 +106,37 @@ tracks/1/keys = {
 "update": 0,
 "values": [Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
 }
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("VelocityApply/AnimatedSprite2D:material:shader_parameter/black_color")
+tracks/2/interp = 0
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0.101961, 0.145098, 0.447059, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("VelocityApply/AnimatedSprite2D:material:shader_parameter/white_color")
+tracks/3/interp = 0
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0.152941, 0.713726, 0.917647, 1)]
+}
 
 [sub_resource type="Animation" id="Animation_clqlr"]
 length = 0.5
 tracks/0/type = "animation"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("AnimatedSprite2D/AnimationPlayer")
+tracks/0/path = NodePath("VelocityApply/AnimatedSprite2D/AnimationPlayer")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -84,7 +146,7 @@ tracks/0/keys = {
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("AnimatedSprite2D:modulate")
+tracks/1/path = NodePath("VelocityApply/AnimatedSprite2D:modulate")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
@@ -92,6 +154,30 @@ tracks/1/keys = {
 "transitions": PackedFloat32Array(1, 2, 1),
 "update": 0,
 "values": [Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("VelocityApply/AnimatedSprite2D:material:shader_parameter/black_color")
+tracks/2/interp = 0
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0.0980392, 0.223529, 0.278431, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("VelocityApply/AnimatedSprite2D:material:shader_parameter/white_color")
+tracks/3/interp = 0
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0.180392, 0.886275, 0.341176, 1)]
 }
 
 [sub_resource type="Animation" id="Animation_teuf5"]
@@ -104,7 +190,7 @@ length = 0.5
 tracks/0/type = "animation"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("AnimatedSprite2D/AnimationPlayer")
+tracks/0/path = NodePath("VelocityApply/AnimatedSprite2D/AnimationPlayer")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -114,7 +200,7 @@ tracks/0/keys = {
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("AnimatedSprite2D:modulate")
+tracks/1/path = NodePath("VelocityApply/AnimatedSprite2D:modulate")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
@@ -123,13 +209,37 @@ tracks/1/keys = {
 "update": 0,
 "values": [Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
 }
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("VelocityApply/AnimatedSprite2D:material:shader_parameter/black_color")
+tracks/2/interp = 0
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0.670588, 0.176471, 0.117647, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("VelocityApply/AnimatedSprite2D:material:shader_parameter/white_color")
+tracks/3/interp = 0
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0.909804, 0.717647, 0.184314, 1)]
+}
 
 [sub_resource type="Animation" id="Animation_i24ip"]
 length = 0.5
 tracks/0/type = "animation"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("AnimatedSprite2D/AnimationPlayer")
+tracks/0/path = NodePath("VelocityApply/AnimatedSprite2D/AnimationPlayer")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -139,7 +249,7 @@ tracks/0/keys = {
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("AnimatedSprite2D:modulate")
+tracks/1/path = NodePath("VelocityApply/AnimatedSprite2D:modulate")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
@@ -147,6 +257,30 @@ tracks/1/keys = {
 "transitions": PackedFloat32Array(1, 2, 1),
 "update": 0,
 "values": [Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("VelocityApply/AnimatedSprite2D:material:shader_parameter/black_color")
+tracks/2/interp = 0
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0.182, 0.185, 0.47, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("VelocityApply/AnimatedSprite2D:material:shader_parameter/white_color")
+tracks/3/interp = 0
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0.53046924, 0.47242826, 1, 1)]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_qicta"]
@@ -161,7 +295,7 @@ _data = {
 &"judgment_perfect": SubResource("Animation_i24ip")
 }
 
-[node name="FunkinJudgment" type="Control" unique_id=1732067903 node_paths=PackedStringArray("animation_player")]
+[node name="FunkinJudgment" type="Control" unique_id=1732067903 node_paths=PackedStringArray("velocity_apply", "animation_player")]
 layout_mode = 3
 anchors_preset = 8
 anchor_left = 0.5
@@ -171,16 +305,22 @@ anchor_bottom = 0.5
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-script = ExtResource("1_s46ii")
+script = ExtResource("1_qicta")
+velocity_apply = NodePath("VelocityApply")
 animation_player = NodePath("AnimationPlayer")
 metadata/_custom_type_script = "uid://d62t527ab1ba"
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=443448318]
+[node name="VelocityApply" type="Node2D" parent="." unique_id=1242547401]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="VelocityApply" unique_id=443448318]
 modulate = Color(1, 1, 1, 0)
+material = SubResource("ShaderMaterial_nlkbp")
 sprite_frames = ExtResource("2_qicta")
 animation = &"killer"
+offset = Vector2(-80, 0)
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="AnimatedSprite2D" unique_id=1695177674]
+[node name="AnimationPlayer" type="AnimationPlayer" parent="VelocityApply/AnimatedSprite2D" unique_id=1695177674]
+libraries/ = SubResource("AnimationLibrary_a3nj1")
 libraries/funkin_judgments_library = ExtResource("2_bn3ep")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=148362703]
