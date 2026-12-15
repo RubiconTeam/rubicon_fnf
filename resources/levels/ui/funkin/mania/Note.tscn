@@ -665,6 +665,7 @@ _data = {
 }
 
 [node name="Note" type="Control" unique_id=425197780 node_paths=PackedStringArray("reference_graphic", "reference_trail", "reference_container")]
+z_index = 1
 layout_mode = 3
 anchors_preset = 8
 anchor_left = 0.5

@@ -3,7 +3,8 @@
 [ext_resource type="PackedScene" uid="uid://c1ny8j886jexf" path="res://resources/levels/ui/funkin/components/funkin_health_bar.tscn" id="1_m7k6q"]
 [ext_resource type="FontFile" uid="uid://dnn4b8ikrsd55" path="res://resources/fonts/fnt_vcr.ttf" id="2_eyer8"]
 [ext_resource type="Script" uid="uid://bg2pdvj68coia" path="res://addons/rubicon_extras/scripts/ui/rubicon_score_display.gd" id="2_ntt4t"]
-[ext_resource type="PackedScene" uid="uid://capw8f5ltr8mo" path="res://resources/levels/ui/funkin/components/funkin_judgment.tscn" id="4_eyer8"]
+[ext_resource type="Script" uid="uid://b6xe1g0m64uhd" path="res://addons/rubicon/scripts/scene/ui/rubicon_judgment_spawner.gd" id="4_eyer8"]
+[ext_resource type="PackedScene" uid="uid://capw8f5ltr8mo" path="res://resources/levels/ui/funkin/components/funkin_judgment.tscn" id="5_yw6hf"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_ssmmx"]
 font = ExtResource("2_eyer8")
@@ -34,10 +35,10 @@ anchor_left = 0.5
 anchor_top = 3.0
 anchor_right = 0.5
 anchor_bottom = 3.0
-offset_left = -265.5
-offset_top = -11.5
-offset_right = 265.5
-offset_bottom = 11.5
+offset_left = -499.5
+offset_top = 12.5
+offset_right = 499.5
+offset_bottom = 35.5
 grow_horizontal = 2
 grow_vertical = 2
 text = "Score: {score_value} - Accuracy: {accuracy_percent}% - Misses: {misses}"
@@ -46,5 +47,12 @@ horizontal_alignment = 1
 script = ExtResource("2_ntt4t")
 unformatted_text = "Score: {score_value} - Accuracy: {accuracy_percent}% - Misses: {misses}"
 
-[node name="FunkinJudgment" parent="." unique_id=1732067903 instance=ExtResource("4_eyer8")]
+[node name="RubiconJudgmentSpawner" type="Control" parent="." unique_id=767637979]
 layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("4_eyer8")
+judgment_scene = ExtResource("5_yw6hf")

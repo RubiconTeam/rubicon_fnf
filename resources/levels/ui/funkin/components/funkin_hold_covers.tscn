@@ -9,19 +9,19 @@ tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
 tracks/0/path = NodePath(".:visible")
-tracks/0/interp = 1
+tracks/0/interp = 0
 tracks/0/loop_wrap = true
 tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
-"update": 1,
+"update": 0,
 "values": [false]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
 tracks/1/path = NodePath("AnimatedSprite2D:offset")
-tracks/1/interp = 1
+tracks/1/interp = 0
 tracks/1/loop_wrap = true
 tracks/1/keys = {
 "times": PackedFloat32Array(0),
@@ -242,6 +242,22 @@ tracks/3/keys = {
 "transitions": PackedFloat32Array(1),
 "update": 0,
 "values": [Vector2(-11, 44)]
+}
+
+[sub_resource type="Animation" id="Animation_sumg0"]
+resource_name = "miss"
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:visible")
+tracks/0/interp = 0
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [false]
 }
 
 [sub_resource type="Animation" id="Animation_m0lk8"]
@@ -518,6 +534,7 @@ _data = {
 &"down_loop": SubResource("Animation_8ht86"),
 &"left_end": SubResource("Animation_j1oap"),
 &"left_loop": SubResource("Animation_1qcbs"),
+&"miss": SubResource("Animation_sumg0"),
 &"right_end": SubResource("Animation_m0lk8"),
 &"right_loop": SubResource("Animation_oa5wu"),
 &"start": SubResource("Animation_lbiqk"),
@@ -527,6 +544,7 @@ _data = {
 
 [node name="FunkinHoldNoteCovers" type="Control" unique_id=796139607 node_paths=PackedStringArray("animation_player")]
 visible = false
+z_index = 1
 layout_mode = 3
 anchors_preset = 8
 anchor_left = 0.5
@@ -537,12 +555,11 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_w4fec")
 animation_player = NodePath("AnimationPlayer")
-starting_cover_animation = &"start"
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1719297589]
-scale = Vector2(1.25, 1.25)
+scale = Vector2(1.5, 1.5)
 sprite_frames = ExtResource("2_lbiqk")
-animation = &"hold_up_loop"
+animation = &"hold_down_loop"
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=732437203]
 libraries/ = SubResource("AnimationLibrary_d1vcq")

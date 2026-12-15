@@ -780,6 +780,7 @@ _data = {
 
 [node name="FunkinNoteSplash" type="Control" unique_id=996934870 node_paths=PackedStringArray("animation_player")]
 visible = false
+z_index = 1
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -801,13 +802,15 @@ grow_horizontal = 2
 grow_vertical = 2
 
 [node name="SplashTop" type="AnimatedSprite2D" parent="Splash" unique_id=186937347]
+scale = Vector2(1.25, 1.25)
 sprite_frames = ExtResource("2_kaa6x")
-animation = &"splash_left_2_tsplit"
+animation = &"splash_down_1_bsplit"
 
 [node name="SplashBottom" type="AnimatedSprite2D" parent="Splash" unique_id=1234969957]
+scale = Vector2(1.5, 1.5)
 sprite_frames = ExtResource("2_kaa6x")
-animation = &"splash_left_2_bsplit"
-offset = Vector2(-10, -25)
+animation = &"splash_down_1_tsplit"
+offset = Vector2(-2, -2)
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1361265828]
 libraries/ = SubResource("AnimationLibrary_mulja")
