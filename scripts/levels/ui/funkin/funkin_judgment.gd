@@ -19,9 +19,9 @@ func spawn_judgment(result: RubiconLevelNoteHitResult.Judgment) -> void:
 		randf_range(velocity_range_min.y, velocity_range_max.y)
 		)
 
-	func _process(delta: float) -> void:
-		if !_enabled:
-			return
+func _process(delta: float) -> void:
+	if !_enabled:
+		return
 
-			velocity_apply.position += velocity * delta
-			velocity.y += gravity * delta
+		velocity_apply.position += velocity * delta
+		velocity.y += gravity * delta
