@@ -6,6 +6,7 @@
 [ext_resource type="SpriteFrames" uid="uid://d0ja20codknua" path="res://assets/levels/ui/funkin/judgments/funkin_judgments.res" id="2_qicta"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_nlkbp"]
+resource_local_to_scene = true
 shader = ExtResource("2_i24ip")
 shader_parameter/black_color = Color(0.182, 0.185, 0.47, 1)
 shader_parameter/white_color = Color(0.53046924, 0.47242826, 1, 1)
