@@ -23,5 +23,5 @@ func _process(delta: float) -> void:
 	if !_enabled:
 		return
 
-		velocity_apply.position += velocity * delta
-		velocity.y += gravity * delta
+	velocity_apply.position += velocity * delta
+	velocity.y += gravity * delta
