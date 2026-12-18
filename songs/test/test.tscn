@@ -98,7 +98,6 @@ bus = &"Music"
 [node name="bf" parent="Stage" unique_id=657420159 node_paths=PackedStringArray("level_note_controller") instance=ExtResource("10_tweun")]
 position = Vector2(1320, 876)
 level_note_controller = NodePath("../../UILayer/UI/Player")
-singing_should_wait_for_release = false
 animations = Dictionary[StringName, StringName]({
 &"mania_lane0_miss": &"miss_left",
 &"mania_lane0_sing": &"sing_left",
@@ -185,31 +184,10 @@ metadata/_edit_lock_ = true
 [node name="FunkinHUD" parent="UILayer/UI" unique_id=814096794 instance=ExtResource("15_ssmmx")]
 layout_mode = 1
 
-[node name="HealthBar" parent="UILayer/UI/FunkinHUD" index="0" unique_id=2000574413 node_paths=PackedStringArray("health_module")]
-health_module = NodePath("../../../../Modules/RubiconHealthModule")
-
-[node name="HealthIconBumper" parent="UILayer/UI/FunkinHUD/HealthBar" index="0" unique_id=1753206126 node_paths=PackedStringArray("level_clock")]
-level_clock = NodePath("../../../../../RubiconLevelClock")
-
-[node name="ColorRect" parent="UILayer/UI/FunkinHUD/HealthBar" index="1" unique_id=37679061]
-grow_horizontal = 1
-grow_vertical = 1
-
-[node name="PathFollow2D" parent="UILayer/UI/FunkinHUD/HealthBar/Path2D" parent_id_path=PackedInt32Array(814096794, 2000574413, 772053415) index="0" unique_id=1230556197]
-position = Vector2(441.99988, 9)
-progress = 442.00012
-
-[node name="GroupFirst" parent="UILayer/UI/FunkinHUD/HealthBar/Path2D/PathFollow2D" index="0" unique_id=1136049132]
-scale = Vector2(1.0000001, 1.0000001)
-
-[node name="GroupSecond" parent="UILayer/UI/FunkinHUD/HealthBar/Path2D/PathFollow2D" index="1" unique_id=1253693466]
-scale = Vector2(-1.0000001, 1.0000001)
-
-[node name="ScoreText" parent="UILayer/UI/FunkinHUD/HealthBar" index="3" unique_id=1729475052 node_paths=PackedStringArray("level_note_controller")]
+[node name="ScoreText" parent="UILayer/UI/FunkinHUD/HealthBar" parent_id_path=PackedInt32Array(814096794, 2000574413) index="3" unique_id=1729475052 node_paths=PackedStringArray("level_note_controller")]
 level_note_controller = NodePath("../../../Player")
 
 [node name="RubiconJudgmentSpawner" parent="UILayer/UI/FunkinHUD" index="1" unique_id=767637979 node_paths=PackedStringArray("level_note_controller")]
-unique_name_in_owner = true
 level_note_controller = NodePath("../../Player")
 
 [node name="Opponent" type="Control" parent="UILayer/UI" unique_id=1414679961 groups=["controllers"]]
@@ -227,6 +205,7 @@ script = ExtResource("17_aijgg")
 chart = ExtResource("15_4way8")
 note_overrides = ExtResource("22_0ktul")
 autoplay = true
+force_on_scene_group = false
 
 [node name="Lane" parent="UILayer/UI/Opponent" unique_id=990823892 instance=ExtResource("20_y6wax")]
 layout_mode = 1
@@ -395,4 +374,3 @@ end_cover_animation = &"right_end"
 miss_cover_animation = &""
 
 [editable path="UILayer/UI/FunkinHUD"]
-[editable path="UILayer/UI/FunkinHUD/HealthBar"]
