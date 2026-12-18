@@ -56,6 +56,7 @@ metadata = ExtResource("2_4gsy0")
 metadata/_custom_type_script = "uid://c7espnyhcgtth"
 
 [node name="RubiconLevelClock" type="Node" parent="." unique_id=39912151]
+unique_name_in_owner = true
 script = ExtResource("5_fkl2l")
 metadata/_custom_type_script = "uid://ca1311fn5lngq"
 
@@ -66,6 +67,7 @@ autoplay = &"scene"
 [node name="Modules" type="Node" parent="." unique_id=413050811]
 
 [node name="RubiconHealthModule" type="Node" parent="Modules" unique_id=2053710346 node_paths=PackedStringArray("note_controller")]
+unique_name_in_owner = true
 script = ExtResource("14_igsps")
 note_controller = NodePath("../../UILayer/UI/Player")
 metadata/_custom_type_script = "uid://dl1v7li3unik0"
@@ -96,6 +98,7 @@ bus = &"Music"
 [node name="bf" parent="Stage" unique_id=657420159 node_paths=PackedStringArray("level_note_controller") instance=ExtResource("10_tweun")]
 position = Vector2(1320, 876)
 level_note_controller = NodePath("../../UILayer/UI/Player")
+singing_should_wait_for_release = false
 animations = Dictionary[StringName, StringName]({
 &"mania_lane0_miss": &"miss_left",
 &"mania_lane0_sing": &"sing_left",
@@ -119,6 +122,7 @@ animations = Dictionary[StringName, StringName]({
 position = Vector2(661, 876)
 scale = Vector2(-1, 1)
 level_note_controller = NodePath("../../UILayer/UI/Opponent")
+singing_should_wait_for_release = false
 animations = Dictionary[StringName, StringName]({
 &"mania_lane0_miss": &"miss_left",
 &"mania_lane0_sing": &"sing_right",
@@ -147,12 +151,11 @@ scale = Vector2(1, -1)
 position = Vector2(785, 625)
 
 [node name="RubiconInterpolatedCamera2D" type="Camera2D" parent="." unique_id=149236068]
-position = Vector2(1226, 625)
+position = Vector2(785, 625)
 zoom = Vector2(1.25, 1.25)
 script = ExtResource("11_thb4w")
-position_interpolate_target = Vector2(1226, 625)
+position_interpolate_target = Vector2(785, 625)
 rotation_interpolate_enabled = false
-rotation_interpolate_target = 3.1415925
 zoom_interpolate_target = Vector2(1.25, 1.25)
 metadata/_custom_type_script = "uid://bk8alxtg2qxnl"
 
@@ -162,7 +165,6 @@ point_map = {
 &"Opponent": NodePath("../../OpponentCameraPoint"),
 &"Player": NodePath("../../PlayerCameraPoint")
 }
-current_point = &"Player"
 metadata/_custom_type_script = "uid://dk0ffxu4bdk3c"
 
 [node name="RubiconCameraBumper" type="Node" parent="RubiconInterpolatedCamera2D" unique_id=1339474565]
@@ -186,8 +188,8 @@ layout_mode = 1
 [node name="HealthBar" parent="UILayer/UI/FunkinHUD" index="0" unique_id=2000574413 node_paths=PackedStringArray("health_module")]
 health_module = NodePath("../../../../Modules/RubiconHealthModule")
 
-[node name="HealthIconBumper" parent="UILayer/UI/FunkinHUD/HealthBar" index="0" unique_id=1753206126 node_paths=PackedStringArray("rubicon_level")]
-rubicon_level = NodePath("../../../../..")
+[node name="HealthIconBumper" parent="UILayer/UI/FunkinHUD/HealthBar" index="0" unique_id=1753206126 node_paths=PackedStringArray("level_clock")]
+level_clock = NodePath("../../../../../RubiconLevelClock")
 
 [node name="ColorRect" parent="UILayer/UI/FunkinHUD/HealthBar" index="1" unique_id=37679061]
 grow_horizontal = 1
@@ -200,24 +202,18 @@ progress = 442.00012
 [node name="GroupFirst" parent="UILayer/UI/FunkinHUD/HealthBar/Path2D/PathFollow2D" index="0" unique_id=1136049132]
 scale = Vector2(1.0000001, 1.0000001)
 
-[node name="HealthIconL" parent="UILayer/UI/FunkinHUD/HealthBar/Path2D/PathFollow2D/GroupFirst" index="0" unique_id=2114972775]
-frame_progress = 1.0
-
 [node name="GroupSecond" parent="UILayer/UI/FunkinHUD/HealthBar/Path2D/PathFollow2D" index="1" unique_id=1253693466]
 scale = Vector2(-1.0000001, 1.0000001)
 
-[node name="HealthIconR" parent="UILayer/UI/FunkinHUD/HealthBar/Path2D/PathFollow2D/GroupSecond" index="0" unique_id=500134408]
-frame_progress = 1.0
-
 [node name="ScoreText" parent="UILayer/UI/FunkinHUD/HealthBar" index="3" unique_id=1729475052 node_paths=PackedStringArray("level_note_controller")]
-text = "Score: {performance_score_value} - Accuracy: {performance_accuracy_percent}% - Misses: {performance_hits_miss}"
 level_note_controller = NodePath("../../../Player")
-unformatted_text = "Score: {performance_score_value} - Accuracy: {performance_accuracy_percent}% - Misses: {performance_hits_miss}"
 
 [node name="RubiconJudgmentSpawner" parent="UILayer/UI/FunkinHUD" index="1" unique_id=767637979 node_paths=PackedStringArray("level_note_controller")]
+unique_name_in_owner = true
 level_note_controller = NodePath("../../Player")
 
 [node name="Opponent" type="Control" parent="UILayer/UI" unique_id=1414679961 groups=["controllers"]]
+unique_name_in_owner = true
 layout_mode = 1
 anchor_left = 0.25
 anchor_top = 1.0
@@ -308,6 +304,7 @@ end_cover_animation = &"right_end"
 miss_cover_animation = &""
 
 [node name="Player" type="Control" parent="UILayer/UI" unique_id=664958273 groups=["controllers"]]
+unique_name_in_owner = true
 layout_mode = 1
 anchor_left = 0.75
 anchor_top = 1.0
