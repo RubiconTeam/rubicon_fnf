@@ -169,6 +169,19 @@ metadata/_custom_type_script = "uid://bcy0fvr2gilvq"
 
 [node name="UI" parent="UILayer" unique_id=648700400 instance=ExtResource("15_nim7k")]
 
+[node name="HealthIconBumper" parent="UILayer/UI/FunkinHUD/HealthBar" parent_id_path=PackedInt32Array(648700400, 814096794, 2000574413) index="0" unique_id=1753206126 node_paths=PackedStringArray("level_clock")]
+level_clock = NodePath("../../../../../RubiconLevelClock")
+
+[node name="PathFollow2D" parent="UILayer/UI/FunkinHUD/HealthBar/Path2D" parent_id_path=PackedInt32Array(648700400, 814096794, 2000574413, 772053415) index="0" unique_id=1230556197]
+position = Vector2(441.99988, 9)
+progress = 442.00012
+
+[node name="GroupFirst" parent="UILayer/UI/FunkinHUD/HealthBar/Path2D/PathFollow2D" index="0" unique_id=1136049132]
+scale = Vector2(1.0000001, 1.0000001)
+
+[node name="GroupSecond" parent="UILayer/UI/FunkinHUD/HealthBar/Path2D/PathFollow2D" index="1" unique_id=1253693466]
+scale = Vector2(-1.0000001, 1.0000001)
+
 [node name="Opponent" parent="UILayer/UI" index="1" unique_id=546365425 node_paths=PackedStringArray("level")]
 level = NodePath("../../..")
 chart = ExtResource("16_gn3wp")
@@ -179,3 +192,4 @@ chart = ExtResource("17_t6h8h")
 
 [editable path="UILayer/UI"]
 [editable path="UILayer/UI/FunkinHUD"]
+[editable path="UILayer/UI/FunkinHUD/HealthBar"]
