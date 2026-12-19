@@ -1,0 +1,201 @@
+[gd_scene format=3 uid="uid://desbnqt0apbxj"]
+
+[ext_resource type="PackedScene" uid="uid://c2fn4h7rdtf8" path="res://resources/levels/ui/funkin/funkin_components.tscn" id="1_vdk0k"]
+[ext_resource type="Script" uid="uid://dpaagofnwlljw" path="res://addons/rubicon/scripts/scene/game/rubicon_level_note_controller.gd" id="2_x2j4i"]
+[ext_resource type="Resource" uid="uid://b248dinmb0vlb" path="res://resources/levels/ui/funkin/funkin_note_override.tres" id="4_uk2ge"]
+[ext_resource type="PackedScene" uid="uid://cnjbaigs5x5hs" path="res://resources/levels/ui/funkin/mania/Lane.tscn" id="5_uwh3l"]
+[ext_resource type="PackedScene" uid="uid://dslpk7i6qqjdl" path="res://resources/levels/ui/funkin/components/funkin_note_splash.tscn" id="6_wf3wa"]
+[ext_resource type="PackedScene" uid="uid://chscl7nbju7ds" path="res://resources/levels/ui/funkin/components/funkin_hold_covers.tscn" id="7_fjgvs"]
+[ext_resource type="Resource" uid="uid://d3gd5egsmfwfp" path="res://addons/rubicon_mania/resources/default_input_map.tres" id="9_wo0rw"]
+
+[node name="UI" type="Control" unique_id=648700400]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_lock_ = true
+
+[node name="FunkinHUD" parent="." unique_id=814096794 instance=ExtResource("1_vdk0k")]
+layout_mode = 1
+
+[node name="ScoreText" parent="FunkinHUD/HealthBar" parent_id_path=PackedInt32Array(814096794, 2000574413) index="3" unique_id=1729475052 node_paths=PackedStringArray("level_note_controller")]
+level_note_controller = NodePath("../../../Player")
+
+[node name="RubiconJudgmentSpawner" parent="FunkinHUD" index="1" unique_id=767637979 node_paths=PackedStringArray("level_note_controller")]
+level_note_controller = NodePath("../../Player")
+
+[node name="Opponent" type="Control" parent="." unique_id=546365425 groups=["controllers"]]
+unique_name_in_owner = true
+layout_mode = 1
+anchor_left = 0.25
+anchor_top = 1.0
+anchor_right = 0.25
+anchor_bottom = 1.0
+offset_top = -160.0
+offset_bottom = -160.0
+grow_horizontal = 2
+grow_vertical = 0
+script = ExtResource("2_x2j4i")
+note_overrides = ExtResource("4_uk2ge")
+autoplay = true
+
+[node name="LaneL" parent="Opponent" unique_id=990823892 instance=ExtResource("5_uwh3l")]
+layout_mode = 1
+offset_left = -240.0
+offset_right = -240.0
+
+[node name="FunkinNoteSplash" parent="Opponent/LaneL" unique_id=996934870 instance=ExtResource("6_wf3wa")]
+layout_mode = 1
+splash_animations = Dictionary[StringName, StringName]({
+&"splash_animation_0": &"splash_left_1",
+&"splash_animation_1": &"splash_left_2"
+})
+
+[node name="FunkinHoldNoteCovers" parent="Opponent/LaneL" unique_id=796139607 instance=ExtResource("7_fjgvs")]
+layout_mode = 1
+loop_cover_animation = &"left_loop"
+end_cover_animation = &"left_end"
+
+[node name="LaneD" parent="Opponent" unique_id=221186548 instance=ExtResource("5_uwh3l")]
+layout_mode = 1
+offset_left = -80.0
+offset_right = -80.0
+lane_id = 1
+
+[node name="FunkinNoteSplash" parent="Opponent/LaneD" unique_id=1061315967 instance=ExtResource("6_wf3wa")]
+layout_mode = 1
+splash_animations = Dictionary[StringName, StringName]({
+&"splash_animation_0": &"splash_down_1",
+&"splash_animation_1": &"splash_down_2"
+})
+
+[node name="FunkinHoldNoteCovers" parent="Opponent/LaneD" unique_id=1460404697 instance=ExtResource("7_fjgvs")]
+layout_mode = 1
+loop_cover_animation = &"down_loop"
+end_cover_animation = &"down_end"
+
+[node name="LaneU" parent="Opponent" unique_id=1580161608 instance=ExtResource("5_uwh3l")]
+layout_mode = 1
+offset_left = 80.0
+offset_right = 80.0
+lane_id = 2
+
+[node name="FunkinNoteSplash" parent="Opponent/LaneU" unique_id=1954773547 instance=ExtResource("6_wf3wa")]
+layout_mode = 1
+splash_animations = Dictionary[StringName, StringName]({
+&"splash_animation_0": &"splash_up_1",
+&"splash_animation_1": &"splash_up_2"
+})
+
+[node name="FunkinHoldNoteCovers" parent="Opponent/LaneU" unique_id=1983725678 instance=ExtResource("7_fjgvs")]
+layout_mode = 1
+loop_cover_animation = &"up_loop"
+end_cover_animation = &"up_end"
+
+[node name="LaneR" parent="Opponent" unique_id=698515997 instance=ExtResource("5_uwh3l")]
+layout_mode = 1
+offset_left = 240.0
+offset_right = 240.0
+lane_id = 3
+
+[node name="FunkinNoteSplash" parent="Opponent/LaneR" unique_id=627984106 instance=ExtResource("6_wf3wa")]
+layout_mode = 1
+splash_animations = Dictionary[StringName, StringName]({
+&"splash_animation_0": &"splash_right_1",
+&"splash_animation_1": &"splash_right_2"
+})
+
+[node name="FunkinHoldNoteCovers" parent="Opponent/LaneR" unique_id=1582184401 instance=ExtResource("7_fjgvs")]
+layout_mode = 1
+loop_cover_animation = &"right_loop"
+end_cover_animation = &"right_end"
+
+[node name="Player" type="Control" parent="." unique_id=750776095 groups=["controllers"]]
+unique_name_in_owner = true
+layout_mode = 1
+anchor_left = 0.75
+anchor_top = 1.0
+anchor_right = 0.75
+anchor_bottom = 1.0
+offset_top = -160.0
+offset_bottom = -160.0
+grow_horizontal = 2
+grow_vertical = 0
+script = ExtResource("2_x2j4i")
+note_overrides = ExtResource("4_uk2ge")
+inputs = ExtResource("9_wo0rw")
+
+[node name="LaneL" parent="Player" unique_id=1959359769 instance=ExtResource("5_uwh3l")]
+layout_mode = 1
+offset_left = -240.0
+offset_right = -240.0
+
+[node name="FunkinNoteSplash" parent="Player/LaneL" unique_id=636551713 instance=ExtResource("6_wf3wa")]
+layout_mode = 1
+splash_animations = Dictionary[StringName, StringName]({
+&"splash_animation_0": &"splash_left_1",
+&"splash_animation_1": &"splash_left_2"
+})
+
+[node name="FunkinHoldNoteCovers" parent="Player/LaneL" unique_id=1038651501 instance=ExtResource("7_fjgvs")]
+layout_mode = 1
+loop_cover_animation = &"left_loop"
+end_cover_animation = &"left_end"
+
+[node name="LaneD" parent="Player" unique_id=1727915705 instance=ExtResource("5_uwh3l")]
+layout_mode = 1
+offset_left = -80.0
+offset_right = -80.0
+lane_id = 1
+
+[node name="FunkinNoteSplash" parent="Player/LaneD" unique_id=393584701 instance=ExtResource("6_wf3wa")]
+layout_mode = 1
+splash_animations = Dictionary[StringName, StringName]({
+&"splash_animation_0": &"splash_down_1",
+&"splash_animation_1": &"splash_down_2"
+})
+
+[node name="FunkinHoldNoteCovers" parent="Player/LaneD" unique_id=1008158881 instance=ExtResource("7_fjgvs")]
+layout_mode = 1
+loop_cover_animation = &"down_loop"
+end_cover_animation = &"down_end"
+
+[node name="LaneU" parent="Player" unique_id=1853984577 instance=ExtResource("5_uwh3l")]
+layout_mode = 1
+offset_left = 80.0
+offset_right = 80.0
+lane_id = 2
+
+[node name="FunkinNoteSplash" parent="Player/LaneU" unique_id=1700972053 instance=ExtResource("6_wf3wa")]
+layout_mode = 1
+splash_animations = Dictionary[StringName, StringName]({
+&"splash_animation_0": &"splash_up_1",
+&"splash_animation_1": &"splash_up_2"
+})
+
+[node name="FunkinHoldNoteCovers" parent="Player/LaneU" unique_id=558736659 instance=ExtResource("7_fjgvs")]
+layout_mode = 1
+loop_cover_animation = &"up_loop"
+end_cover_animation = &"up_end"
+
+[node name="LaneR" parent="Player" unique_id=1683109475 instance=ExtResource("5_uwh3l")]
+layout_mode = 1
+offset_left = 240.0
+offset_right = 240.0
+lane_id = 3
+
+[node name="FunkinNoteSplash" parent="Player/LaneR" unique_id=1770192671 instance=ExtResource("6_wf3wa")]
+layout_mode = 1
+splash_animations = Dictionary[StringName, StringName]({
+&"splash_animation_0": &"splash_right_1",
+&"splash_animation_1": &"splash_right_2"
+})
+
+[node name="FunkinHoldNoteCovers" parent="Player/LaneR" unique_id=96387979 instance=ExtResource("7_fjgvs")]
+layout_mode = 1
+loop_cover_animation = &"right_loop"
+end_cover_animation = &"right_end"
+
+[editable path="FunkinHUD"]
