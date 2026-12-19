@@ -15,6 +15,8 @@
 [ext_resource type="Script" uid="uid://bcy0fvr2gilvq" path="res://addons/rubicon_extras/scripts/camera/rubicon_camera_bumper.gd" id="13_euuo4"]
 [ext_resource type="Script" uid="uid://dl1v7li3unik0" path="res://addons/rubicon/scripts/scene/game/modules/rubicon_health_module.gd" id="14_igsps"]
 [ext_resource type="PackedScene" uid="uid://desbnqt0apbxj" path="res://resources/levels/ui/funkin/funkin_ui.tscn" id="15_nim7k"]
+[ext_resource type="Resource" uid="uid://m5fq7cbgv345" path="res://songs/test/data/chart_opponent.tres" id="16_gn3wp"]
+[ext_resource type="Resource" uid="uid://cwdd84d5ly63w" path="res://songs/test/data/chart_player.tres" id="17_t6h8h"]
 
 [sub_resource type="Animation" id="Animation_4way8"]
 length = 0.001
@@ -169,9 +171,11 @@ metadata/_custom_type_script = "uid://bcy0fvr2gilvq"
 
 [node name="Opponent" parent="UILayer/UI" index="1" unique_id=546365425 node_paths=PackedStringArray("level")]
 level = NodePath("../../..")
+chart = ExtResource("16_gn3wp")
 
 [node name="Player" parent="UILayer/UI" index="2" unique_id=750776095 node_paths=PackedStringArray("level")]
 level = NodePath("../../..")
+chart = ExtResource("17_t6h8h")
 
 [editable path="UILayer/UI"]
 [editable path="UILayer/UI/FunkinHUD"]
